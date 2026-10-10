@@ -1,0 +1,12 @@
+[
+  {
+    "case": "supported",
+    "exit_code": 0,
+    "stdout": "dll_sha256=88eabf78f961e0abe26b397521b05f4ba6cd752727fb9db74a2b3f660b0400f2\r\nstage=verified\r\n"
+  },
+  {
+    "case": "unsupported",
+    "exit_code": 10,
+    "stdout": "dll_sha256=71aa3cf4822da0ca6eaa1c0f2fa4d66d85075111f90ef97d19ad015071ea117f\r\nstage=unsupported-dll\r\n"
+  }
+]

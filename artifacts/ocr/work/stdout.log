@@ -1,0 +1,113 @@
+ocr_worker_socket_block_selftest=1
+ocr_worker_core_weixin_loaded=0
+[XNet:::::0] DNN optimizing model
+
+[XNet:::::0] DNN optimizing model done in: 1.9574ms
+
+[XNet:::::0] DNN compiling model
+
+[XNet:::::0] DNN compiling model done in: 7.7497ms
+
+[XNet:::::0] DNN planning memory
+
+[XNet:::::0] DNN planning memory done in: 0.0822ms
+
+[XNet:::::0] DNN optimizing model
+
+[XNet:::::0] DNN optimizing model done in: 1.3494ms
+
+[XNet:::::0] DNN compiling model
+
+[XNet:::::0] DNN compiling model done in: 8.9944ms
+
+[XNet:::::0] DNN planning memory
+
+[XNet:::::0] DNN planning memory done in: 0.0529ms
+
+[XNet:::::0] DNN optimizing model
+
+[XNet:::::0] DNN optimizing model done in: 1.2593ms
+
+[XNet:::::0] DNN compiling model
+
+[XNet:::::0] DNN compiling model done in: 8.6907ms
+
+[XNet:::::0] DNN planning memory
+
+[XNet:::::0] DNN planning memory done in: 0.0498ms
+
+[WeVision][I][F:\devops-wv\workspace\p-bd46554ed92a497bbd9d7bdbb2d520bc\src\src\modules\ocr\paragraph_recognizer.cc](25): [ParagraphRecognizer] Using new detection
+[XNet:::::0] DNN optimizing model
+
+[XNet:::::0] DNN optimizing model done in: 1.8311ms
+
+[XNet:::::0] DNN compiling model
+
+[XNet:::::0] DNN compiling model done in: 2.1827ms
+
+[XNet:::::0] DNN planning memory
+
+[XNet:::::0] DNN planning memory done in: 0.0736ms
+
+[XNet:::::0] DNN optimizing model
+
+[XNet:::::0] DNN optimizing model done in: 0.1214ms
+
+[XNet:::::0] DNN compiling model
+
+[XNet:::::0] DNN compiling model done in: 1.5036ms
+
+[XNet:::::0] DNN planning memory
+
+[XNet:::::0] DNN planning memory done in: 0.011ms
+
+[XNet:::::0] DNN optimizing model
+
+[XNet:::::0] DNN optimizing model done in: 0.8494ms
+
+[XNet:::::0] DNN compiling model
+
+[XNet:::::0] DNN compiling model done in: 1.7259ms
+
+[XNet:::::0] DNN planning memory
+
+[XNet:::::0] DNN planning memory done in: 0.0421ms
+
+[qbar::F:\devops-wv\workspace\p-8f7a82cf63c54fb084f58cf6e2927958\src\Src\QBar\QBarDecode.cpp::Init:248] QBar Init success.try_video=0, detect_net init=1, super_resolution_net init=1 is_enable_cls=170
+
+[qbar::F:\devops-wv\workspace\p-8f7a82cf63c54fb084f58cf6e2927958\src\Src\QBar\QBarDecode.cpp::Init:253] [QBar] Line 253, optSR 0, optDet 0, sr model path C:\Users\DMX\AppData\Roaming\Tencent\xwechat\XPlugin\Plugins\WeChatOcr\8096\extracted\DeepSR_REPSR_R_M4C16_Flip_ep24.xnet, det model path C:\Users\DMX\AppData\Roaming\Tencent\xwechat\XPlugin\Plugins\WeChatOcr\8096\extracted\QBarDetV1.7.0.26.xnet
+
+[XNet:::::0] DNN optimizing model
+
+[XNet:::::0] DNN optimizing model done in: 0.6812ms
+
+[XNet:::::0] DNN compiling model
+
+[XNet:::::0] DNN compiling model done in: 3.1094ms
+
+[XNet:::::0] DNN planning memory
+
+[XNet:::::0] DNN planning memory done in: 0.0415ms
+
+[XNet:::::0] DNN optimizing model
+
+[XNet:::::0] DNN optimizing model done in: 0.8797ms
+
+[XNet:::::0] DNN compiling model
+
+[XNet:::::0] Operand 57 will also be used by Op 82, so it cannot be aliased with operand 60
+
+[XNet:::::0] DNN compiling model done in: 6.5754ms
+
+[XNet:::::0] DNN planning memory
+
+[XNet:::::0] DNN planning memory done in: 0.0871ms
+
+[INFO   ] DNN optimizing model
+[INFO   ] DNN optimizing model done in: 1.1476ms
+[INFO   ] DNN compiling model
+[INFO   ] DNN compiling model done in: 64.9885ms
+[INFO   ] DNN planning memory
+[INFO   ] DNN planning memory done in: 0.0521ms
+ocr_result={"errcode":0,"imgpath":"D:\\Project\\wx-screenshot\\artifacts\\ocr\\synthetic.png","width":1100,"height":260,"ocr_response":[{"left":27.098696,"top":32.354221,"right":473.734222,"bottom":88.401604,"rate":0.998161,"text":"微信截图独立调用测试","details":[{"chars":"微","left":27.098698,"top":36.667755,"right":72.401093,"bottom":86.799957},{"chars":"信","left":71.867004,"top":36.186565,"right":117.169395,"bottom":86.318764},{"chars":"截","left":116.635307,"top":35.705372,"right":161.937698,"bottom":85.837570},{"chars":"图","left":161.403625,"top":35.224182,"right":206.706009,"bottom":85.356384},{"chars":"独","left":206.171921,"top":34.742992,"right":251.474319,"bottom":84.875191},{"chars":"立","left":250.940231,"top":34.261799,"right":296.242615,"bottom":84.393997},{"chars":"调","left":295.708557,"top":33.780609,"right":341.010925,"bottom":83.912811},{"chars":"用","left":340.476868,"top":33.299416,"right":385.779236,"bottom":83.431618},{"chars":"测","left":378.849701,"top":32.886967,"right":424.152069,"bottom":83.019173},{"chars":"试","left":423.618011,"top":32.405777,"right":468.920380,"bottom":82.537979}]},{"left":32.083336,"top":114.537445,"right":564.895874,"bottom":161.497787,"rate":0.966482,"text":"Offline OCR 2026 123456","details":[{"chars":"Offline","left":37.843472,"top":114.537445,"right":170.326599,"bottom":160.030273},{"chars":" ","left":170.326599,"top":114.537445,"right":187.606995,"bottom":160.030273},{"chars":"OCR","left":193.367142,"top":114.537445,"right":274.009033,"bottom":160.030273},{"chars":" ","left":279.769165,"top":114.537445,"right":297.049591,"bottom":160.030273},{"chars":"2","left":297.049591,"top":114.537445,"right":314.329987,"bottom":160.030273},{"chars":"0","left":320.090118,"top":114.537445,"right":337.370514,"bottom":160.030273},{"chars":"2","left":348.890808,"top":114.537445,"right":366.171204,"bottom":160.030273},{"chars":"6","left":371.931335,"top":114.537445,"right":389.211761,"bottom":160.030273},{"chars":" ","left":394.971893,"top":114.537445,"right":412.252289,"bottom":160.030273},{"chars":"1","left":412.252289,"top":114.537445,"right":429.532684,"bottom":160.030273},{"chars":"2","left":441.052979,"top":114.537445,"right":458.333374,"bottom":160.030273},{"chars":"3","left":464.093506,"top":114.537445,"right":481.373932,"bottom":160.030273},{"chars":"4","left":492.894196,"top":114.537445,"right":510.174591,"bottom":160.030273},{"chars":"5","left":515.934753,"top":114.537445,"right":533.215149,"bottom":160.030273},{"chars":"6","left":544.735413,"top":114.537445,"right":562.015808,"bottom":160.030273}]}]}
+ocr_call_success=1

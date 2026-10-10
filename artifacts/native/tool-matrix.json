@@ -1,0 +1,128 @@
+[
+  {
+    "tool": "rectangle",
+    "exit_code": 0,
+    "timeout": false,
+    "changed_pixels": [
+      "1760"
+    ],
+    "text_item_created": false,
+    "clipboard": {
+      "sequence": 2429,
+      "bitmap_available": true,
+      "header_size": 124,
+      "width": 320,
+      "height": 240,
+      "allocated_bytes": 230524,
+      "windows_bitmap_read_rows": 240
+    },
+    "exceptions": [],
+    "stderr": ""
+  },
+  {
+    "tool": "ellipse",
+    "exit_code": 0,
+    "timeout": false,
+    "changed_pixels": [
+      "1768"
+    ],
+    "text_item_created": false,
+    "clipboard": {
+      "sequence": 2449,
+      "bitmap_available": true,
+      "header_size": 124,
+      "width": 320,
+      "height": 240,
+      "allocated_bytes": 230524,
+      "windows_bitmap_read_rows": 240
+    },
+    "exceptions": [],
+    "stderr": ""
+  },
+  {
+    "tool": "arrow",
+    "exit_code": 0,
+    "timeout": false,
+    "changed_pixels": [
+      "970"
+    ],
+    "text_item_created": false,
+    "clipboard": {
+      "sequence": 2469,
+      "bitmap_available": true,
+      "header_size": 124,
+      "width": 320,
+      "height": 240,
+      "allocated_bytes": 230524,
+      "windows_bitmap_read_rows": 240
+    },
+    "exceptions": [],
+    "stderr": ""
+  },
+  {
+    "tool": "pen",
+    "exit_code": 0,
+    "timeout": false,
+    "changed_pixels": [
+      "866"
+    ],
+    "text_item_created": false,
+    "clipboard": {
+      "sequence": 2489,
+      "bitmap_available": true,
+      "header_size": 124,
+      "width": 320,
+      "height": 240,
+      "allocated_bytes": 230524,
+      "windows_bitmap_read_rows": 240
+    },
+    "exceptions": [],
+    "stderr": ""
+  },
+  {
+    "tool": "mosaic",
+    "exit_code": 0,
+    "timeout": false,
+    "changed_pixels": [
+      "1324"
+    ],
+    "text_item_created": false,
+    "clipboard": {
+      "sequence": 2509,
+      "bitmap_available": true,
+      "header_size": 124,
+      "width": 320,
+      "height": 240,
+      "allocated_bytes": 230524,
+      "windows_bitmap_read_rows": 240
+    },
+    "exceptions": [],
+    "stderr": ""
+  },
+  {
+    "tool": "text",
+    "exit_code": 0,
+    "timeout": false,
+    "changed_pixels": [],
+    "text_item_created": true,
+    "clipboard": null,
+    "exceptions": [],
+    "stderr": ""
+  },
+  {
+    "tool": "undo",
+    "exit_code": 0,
+    "changed_pixels": [
+      "0"
+    ],
+    "clipboard": {
+      "sequence": 2529,
+      "bitmap_available": true,
+      "header_size": 124,
+      "width": 320,
+      "height": 240,
+      "allocated_bytes": 230524,
+      "windows_bitmap_read_rows": 240
+    }
+  }
+]

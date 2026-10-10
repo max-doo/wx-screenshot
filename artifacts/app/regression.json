@@ -1,0 +1,134 @@
+[
+  {
+    "tool": "rectangle",
+    "exit_code": 0,
+    "clipboard": {
+      "sequence": 45,
+      "bitmap_available": true,
+      "header_size": 124,
+      "width": 320,
+      "height": 240,
+      "allocated_bytes": 230524,
+      "windows_bitmap_read_rows": 240
+    },
+    "client_absent": true
+  },
+  {
+    "tool": "ellipse",
+    "exit_code": 0,
+    "clipboard": {
+      "sequence": 65,
+      "bitmap_available": true,
+      "header_size": 124,
+      "width": 320,
+      "height": 240,
+      "allocated_bytes": 230524,
+      "windows_bitmap_read_rows": 240
+    },
+    "client_absent": true
+  },
+  {
+    "tool": "arrow",
+    "exit_code": 0,
+    "clipboard": {
+      "sequence": 85,
+      "bitmap_available": true,
+      "header_size": 124,
+      "width": 320,
+      "height": 240,
+      "allocated_bytes": 230524,
+      "windows_bitmap_read_rows": 240
+    },
+    "client_absent": true
+  },
+  {
+    "tool": "pen",
+    "exit_code": 0,
+    "clipboard": {
+      "sequence": 105,
+      "bitmap_available": true,
+      "header_size": 124,
+      "width": 320,
+      "height": 240,
+      "allocated_bytes": 230524,
+      "windows_bitmap_read_rows": 240
+    },
+    "client_absent": true
+  },
+  {
+    "tool": "mosaic",
+    "exit_code": 0,
+    "clipboard": {
+      "sequence": 145,
+      "bitmap_available": true,
+      "header_size": 124,
+      "width": 320,
+      "height": 240,
+      "allocated_bytes": 230524,
+      "windows_bitmap_read_rows": 240
+    },
+    "client_absent": true
+  },
+  {
+    "tool": "undo",
+    "exit_code": 0,
+    "clipboard": {
+      "sequence": 165,
+      "bitmap_available": true,
+      "header_size": 124,
+      "width": 320,
+      "height": 240,
+      "allocated_bytes": 230524,
+      "windows_bitmap_read_rows": 240
+    },
+    "client_absent": true
+  },
+  {
+    "blocked_feature": "ocr",
+    "exit_code": 0,
+    "returned": true,
+    "client_absent": true
+  },
+  {
+    "blocked_feature": "long",
+    "exit_code": 0,
+    "returned": true,
+    "client_absent": true
+  },
+  {
+    "blocked_feature": "save",
+    "exit_code": 0,
+    "returned": true,
+    "client_absent": true
+  },
+  {
+    "blocked_feature": "pin",
+    "exit_code": 0,
+    "returned": true,
+    "client_absent": true
+  },
+  {
+    "blocked_feature": "translate",
+    "exit_code": 0,
+    "returned": true,
+    "client_absent": true
+  },
+  {
+    "blocked_feature": "ai",
+    "exit_code": 0,
+    "returned": true,
+    "client_absent": true
+  },
+  {
+    "blocked_feature": "aimosaic",
+    "exit_code": 0,
+    "returned": true,
+    "client_absent": true
+  },
+  {
+    "blocked_feature": "qrcode",
+    "exit_code": 0,
+    "returned": true,
+    "client_absent": true
+  }
+]

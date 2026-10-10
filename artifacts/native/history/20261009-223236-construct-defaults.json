@@ -1,0 +1,14 @@
+{
+  "exit_code": 3,
+  "stdout": "stage=load-library\r\nmodule_base=00007FFC70690000\r\nstage=qapplication-constructor\r\nqapplication=000001C2EC140000\r\nhost_only_patch=baa880 size=12\r\nhost_only_patch=1d60a53 size=12\r\nhost_only_patch=1d6bdcf size=5\r\nstage=screenshoter-constructor\r\nfirst_exception=c0000005 phase=screenshoter-constructor rva=1d5381f rax=0 rcx=1c2edabedd0\r\nexception=c0000005 phase=screenshoter-constructor address=00007FFC723E381F module_rva=1d5381f\r\nstack[0]=7ffc723e381f module_rva=1d5381f\r\nstack[1]=7ffc723dd832 module_rva=1d4d832\r\nstack[2]=7ffc723d9a3c module_rva=1d49a3c\r\nstack[3]=7ffc723ef452 module_rva=1d5f452\r\nstack[4]=7ff65e0fc8f4 module_rva=fffffff9eda6c8f4\r\nstack[5]=7ff65e08ed62 module_rva=fffffff9ed9fed62\r\nstack[6]=7ff65e0880c8 module_rva=fffffff9ed9f80c8\r\nstack[7]=7ffd873b7374 module_rva=116d27374\r\nstack[8]=7ffd887bcc91 module_rva=11812cc91\r\n",
+  "stderr": "",
+  "timeout": false,
+  "mode": "construct-defaults",
+  "hold_seconds": 2,
+  "observed_at": "2026-10-09T22:32:36.432025+08:00",
+  "dll_sha256": "88eabf78f961e0abe26b397521b05f4ba6cd752727fb9db74a2b3f660b0400f2",
+  "weixin_pids_before": [],
+  "weixin_pids_after": [],
+  "client_absent_at_both_snapshots": true,
+  "note": "Own host only, no WeChatMain call; no existing-process injection or on-disk patch. Defaults modes temporarily patch six service dependencies in this child only. Client absence snapshots do not prove full feature acceptance."
+}

@@ -1,0 +1,174 @@
+��У��΢�� 4.1.15.53����������ԭ����ͼ������
+dll_sha256=88eabf78f961e0abe26b397521b05f4ba6cd752727fb9db74a2b3f660b0400f2
+
+stage=load-library
+
+module_base=00007FFBA1D30000
+
+stage=qapplication-constructor
+
+qapplication=0000024CD6CA0000
+
+host_only_patch=baa880 size=12
+
+host_only_patch=1d68ac5 size=5
+
+host_only_patch=1d68e60 size=5
+
+host_only_patch=1d5381a size=15
+
+host_only_patch=1d56050 size=1
+
+host_only_patch=1d60a53 size=12
+
+host_only_patch=4281a11 size=7
+
+host_only_patch=1d6bdcf size=5
+
+host_only_patch=1d6c098 size=5
+
+host_only_patch=1d6c2df size=5
+
+host_only_patch=1d6c4fd size=5
+
+host_only_patch=1d6c77f size=5
+
+host_only_patch=1d62890 size=12
+
+host_only_patch=1d68ac5 size=5
+
+host_only_patch=1d68e39 size=5
+
+host_only_patch=1d42e00 size=12
+
+host_only_patch=1d658e0 size=1
+
+host_only_patch=1d67b90 size=1
+
+host_only_patch=1d633d0 size=1
+
+host_only_patch=1d67160 size=1
+
+host_only_patch=1d671f0 size=1
+
+host_only_patch=1d645c0 size=1
+
+host_only_patch=1d61a90 size=1
+
+host_only_patch=8d3e80 size=1
+
+host_only_patch=8d3ea0 size=1
+
+host_only_patch=8d3f30 size=1
+
+basic_features_only=1 advanced_commands_blocked=10
+
+stage=screenshot-style-initializer
+
+native_toolbar_size=32,32
+
+stage=screenshoter-constructor
+
+screenshoter=0000024CDB7F0000 vtable=00007FFBAB0A9A98
+
+stage=screenshoter-start
+
+stage=start-returned
+
+pixmap_offset=e8 width=2560 height=1440
+
+pixmap_offset=108 width=0 height=0
+
+captured_image_width=2560 height=1440 depth=32 sampled_pixels=256 samples_different_from_first=224
+
+visible_own_window=0000000000110E1E class=Qt51514QWindowIcon rect=0,0,2560,1440
+
+visible_own_window_count=1
+
+stage=selection-handler-integration-probe
+
+stage=selection-handler-returned
+
+pixmap_offset=e8 width=2560 height=1440
+
+pixmap_offset=108 width=0 height=0
+
+captured_image_width=2560 height=1440 depth=32 sampled_pixels=256 samples_different_from_first=224
+
+visible_own_window=0000000000110E1E class=Qt51514QWindowIcon rect=0,0,2560,1440
+
+visible_own_window_count=1
+
+ocr_toolbar_button_present=1 disabled=0 state_flags=0
+
+native_control_class=weshot::WeShotEditormenu
+
+native_control_class=weshot::ButtonGroup
+
+native_control_class=mmui::XButton
+
+native_control_class=mmui::XButton
+
+native_control_class=mmui::XButton
+
+native_control_class=mmui::XButton
+
+native_control_class=mmui::XButton
+
+native_control_class=mmui::XButton
+
+native_control_class=mmui::XButton
+
+native_control_class=mmui::XButton
+
+native_control_class=mmui::XButton
+
+native_control_class=mmui::XButton
+
+native_control_class=mmui::XButton
+
+native_control_class=mmui::XButton
+
+native_control_class=mmui::XButton
+
+native_control_class=mmui::XButton
+
+native_control_class=mmui::XButton
+
+native_control_class=mmui::XButton
+
+native_control_class=mmui::XButton
+
+native_toolbar_controls=19
+
+render_scene=0000024CDDADED50 render_view=0000024CDDAC86A0
+
+native_feature=long rva=1d63200 context=0000024CD87971E0 service=0000000000000000
+
+stage=native-feature-probe
+
+stage=long-local-launch
+
+long_desktop_rect=0,0,2559,1439 long_selection_rect=240,83,2559,1399
+
+first_exception=c0000005 phase=long-local-launch rva=1d3f052 rax=0 rcx=2
+
+exception=c0000005 phase=long-local-launch address=00007FFBA3A6F052 module_rva=1d3f052
+
+stack[0]=7ffba3a6f052 module_rva=1d3f052
+
+stack[1]=7ff7ba80177f module_rva=fffffffc18ad177f
+
+stack[2]=7ffba3a93350 module_rva=1d63350
+
+stack[3]=7ff7ba802db3 module_rva=fffffffc18ad2db3
+
+stack[4]=7ff7ba803fe8 module_rva=fffffffc18ad3fe8
+
+stack[5]=7ff7ba804234 module_rva=fffffffc18ad4234
+
+stack[6]=7ffcb0f47374 module_rva=10f217374
+
+stack[7]=7ffcb15fcc91 module_rva=10f8ccc91
+
+������־��D:\Project\wx-screenshot\artifacts\native\feature-basic-defaults-long-result.json

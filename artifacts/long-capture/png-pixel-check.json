@@ -1,0 +1,14 @@
+[
+  {
+    "direction": "copy",
+    "width": 640,
+    "height": 840,
+    "all_pixel_mismatches": 0
+  },
+  {
+    "direction": "up",
+    "width": 640,
+    "height": 840,
+    "all_pixel_mismatches": 0
+  }
+]

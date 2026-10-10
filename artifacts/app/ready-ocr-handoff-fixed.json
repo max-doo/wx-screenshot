@@ -1,0 +1,8 @@
+{
+  "tray_running": true,
+  "standby_host_count": 1,
+  "clipboard_unchanged_during_standby": true,
+  "worker_ready": true,
+  "live_temp_equals_tmp": true,
+  "weixin_pids": []
+}

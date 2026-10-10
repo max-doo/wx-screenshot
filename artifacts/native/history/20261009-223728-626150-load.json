@@ -1,0 +1,16 @@
+{
+  "exit_code": 2,
+  "stdout": "",
+  "stderr": "",
+  "timeout": false,
+  "mode": "load",
+  "hold_seconds": 2,
+  "observed_at": "2026-10-09T22:37:28.617723+08:00",
+  "supported_version": "4.1.15.53",
+  "weixin_pids_before": [],
+  "dll_path": "D:\\Program Files (x86)\\Tencent\\Weixin\\4.1.13.65\\Weixin.dll",
+  "error": "微信组件不存在：D:\\Program Files (x86)\\Tencent\\Weixin\\4.1.13.65\\Weixin.dll。可能已随微信更新移除。",
+  "weixin_pids_after": [],
+  "client_absent_at_both_snapshots": true,
+  "note": "Own host only; no WeChatMain call, existing-process injection or on-disk patch. Defaults modes adapt six dependencies in this child only. Process snapshots and window/image evidence do not prove selection/editing/clipboard acceptance."
+}

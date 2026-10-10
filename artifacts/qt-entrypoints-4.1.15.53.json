@@ -1,0 +1,681 @@
+[
+  {
+    "class": "weshot::ScreenShoter",
+    "strings": [
+      "weshot::ScreenShoter",
+      "pinData",
+      "",
+      "std::shared_ptr<QMimeData>",
+      "Captured",
+      "etype",
+      "closed",
+      "start",
+      "exit",
+      "share",
+      "pin",
+      "ask_ai",
+      "ask_ai_with_prompt",
+      "prompt",
+      "save",
+      "copy",
+      "qrcode",
+      "handle_qr_code_result",
+      "convert",
+      "long_screenshot",
+      "translate_enter",
+      "translate_leave",
+      "aimosaic_enter",
+      "aimosaic_leave",
+      "snip",
+      "std::pair<QPixmap,QPoint>",
+      "moveMenu",
+      "updateCursor",
+      "ShotplaceLocation",
+      "refresh",
+      "createItem",
+      "pos",
+      "finishItem",
+      "ShimmerStart",
+      "ShimmerReset",
+      "ShimmerFadeOut",
+      "UpdateShimmerExclusions",
+      "UpdateDPI",
+      "UpdateGeometry",
+      "VirtualGeometry",
+      "smile_show",
+      "QPixmap&",
+      "pixmap",
+      "use_pixel",
+      "sk_sp<SkImage>",
+      "kernel::FileBufferPtr",
+      "file_buffer",
+      "handle_qrcode",
+      "kernel::manager::QRItemResult",
+      "item",
+      "handle_capture",
+      "translate_image",
+      "OpenOcrPreview",
+      "file_path",
+      "std::shared_ptr<kernel::manager::OCRResult>",
+      "preloaded_ocr",
+      "ShowSelectionCenterFailToast",
+      "text",
+      "ReportAiMenuResultToast",
+      "is_translate",
+      "get_pixmap",
+      "gen_pixmap_file",
+      "gen_pixmap_file_translate",
+      "handle_menu_copy",
+      "handle_menu_close",
+      "handle_keyboard_escape",
+      "handle_keyboard_enter",
+      "handle_keyboard_return",
+      "handle_mouse_dbclick"
+    ],
+    "stringdata_rva": "0xb3aca20",
+    "static_metaobject_rva": "0x90576f8",
+    "static_metacall_rva": "0x8d4d30",
+    "parent_metaobject_rva": "0x91cf0e0",
+    "methods": [
+      {
+        "index": 0,
+        "name": "pinData",
+        "flags": 6,
+        "parameters": [
+          43,
+          2147483651,
+          2
+        ]
+      },
+      {
+        "index": 1,
+        "name": "Captured",
+        "flags": 6,
+        "parameters": [
+          43,
+          2,
+          5
+        ]
+      },
+      {
+        "index": 2,
+        "name": "closed",
+        "flags": 6,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 3,
+        "name": "start",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 4,
+        "name": "exit",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 5,
+        "name": "share",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 6,
+        "name": "pin",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 7,
+        "name": "ask_ai",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 8,
+        "name": "ask_ai_with_prompt",
+        "flags": 10,
+        "parameters": [
+          43,
+          10,
+          13
+        ]
+      },
+      {
+        "index": 9,
+        "name": "save",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 10,
+        "name": "copy",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 11,
+        "name": "qrcode",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 12,
+        "name": "handle_qr_code_result",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 13,
+        "name": "convert",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 14,
+        "name": "long_screenshot",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 15,
+        "name": "translate_enter",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 16,
+        "name": "translate_leave",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 17,
+        "name": "aimosaic_enter",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 18,
+        "name": "aimosaic_leave",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 19,
+        "name": "snip",
+        "flags": 10,
+        "parameters": [
+          2147483673
+        ]
+      },
+      {
+        "index": 20,
+        "name": "moveMenu",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 21,
+        "name": "updateCursor",
+        "flags": 10,
+        "parameters": [
+          43,
+          2147483676,
+          2
+        ]
+      },
+      {
+        "index": 22,
+        "name": "refresh",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 23,
+        "name": "createItem",
+        "flags": 10,
+        "parameters": [
+          43,
+          26,
+          31
+        ]
+      },
+      {
+        "index": 24,
+        "name": "finishItem",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 25,
+        "name": "ShimmerStart",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 26,
+        "name": "ShimmerReset",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 27,
+        "name": "ShimmerFadeOut",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 28,
+        "name": "UpdateShimmerExclusions",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 29,
+        "name": "UpdateDPI",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 30,
+        "name": "UpdateGeometry",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 31,
+        "name": "VirtualGeometry",
+        "flags": 10,
+        "parameters": [
+          19
+        ]
+      },
+      {
+        "index": 32,
+        "name": "smile_show",
+        "flags": 10,
+        "parameters": [
+          43,
+          2147483689,
+          1,
+          42,
+          43
+        ]
+      },
+      {
+        "index": 33,
+        "name": "smile_show",
+        "flags": 42,
+        "parameters": [
+          43,
+          2147483689,
+          42
+        ]
+      },
+      {
+        "index": 34,
+        "name": "smile_show",
+        "flags": 10,
+        "parameters": [
+          43,
+          2147483692,
+          1,
+          42,
+          43
+        ]
+      },
+      {
+        "index": 35,
+        "name": "smile_show",
+        "flags": 42,
+        "parameters": [
+          43,
+          2147483692,
+          42
+        ]
+      },
+      {
+        "index": 36,
+        "name": "smile_show",
+        "flags": 10,
+        "parameters": [
+          43,
+          2147483693,
+          46
+        ]
+      },
+      {
+        "index": 37,
+        "name": "handle_qrcode",
+        "flags": 10,
+        "parameters": [
+          43,
+          2147483696,
+          49
+        ]
+      },
+      {
+        "index": 38,
+        "name": "handle_capture",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 39,
+        "name": "translate_image",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 40,
+        "name": "OpenOcrPreview",
+        "flags": 10,
+        "parameters": [
+          43,
+          10,
+          2147483702,
+          53,
+          55
+        ]
+      },
+      {
+        "index": 41,
+        "name": "OpenOcrPreview",
+        "flags": 42,
+        "parameters": [
+          43,
+          10,
+          53
+        ]
+      },
+      {
+        "index": 42,
+        "name": "ShowSelectionCenterFailToast",
+        "flags": 10,
+        "parameters": [
+          43,
+          10,
+          57
+        ]
+      },
+      {
+        "index": 43,
+        "name": "ReportAiMenuResultToast",
+        "flags": 10,
+        "parameters": [
+          43,
+          1,
+          59
+        ]
+      },
+      {
+        "index": 44,
+        "name": "get_pixmap",
+        "flags": 10,
+        "parameters": [
+          65
+        ]
+      },
+      {
+        "index": 45,
+        "name": "gen_pixmap_file",
+        "flags": 10,
+        "parameters": [
+          10
+        ]
+      },
+      {
+        "index": 46,
+        "name": "gen_pixmap_file_translate",
+        "flags": 10,
+        "parameters": [
+          10
+        ]
+      },
+      {
+        "index": 47,
+        "name": "handle_menu_copy",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 48,
+        "name": "handle_menu_close",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 49,
+        "name": "handle_keyboard_escape",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 50,
+        "name": "handle_keyboard_enter",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 51,
+        "name": "handle_keyboard_return",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 52,
+        "name": "handle_mouse_dbclick",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      }
+    ]
+  },
+  {
+    "class": "mmui::ScreenshotView",
+    "strings": [
+      "mmui::ScreenshotView",
+      "ScreenshotWillStart",
+      "",
+      "ScreenshotDidFinish",
+      "etype",
+      "signalUpdate",
+      "Captured"
+    ],
+    "stringdata_rva": "0xb3abb40",
+    "static_metaobject_rva": "0x9056740",
+    "static_metacall_rva": "0x8d2650",
+    "parent_metaobject_rva": "0x8fb8908",
+    "methods": [
+      {
+        "index": 0,
+        "name": "ScreenshotWillStart",
+        "flags": 6,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 1,
+        "name": "ScreenshotDidFinish",
+        "flags": 6,
+        "parameters": [
+          43,
+          2,
+          4
+        ]
+      },
+      {
+        "index": 2,
+        "name": "signalUpdate",
+        "flags": 6,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 3,
+        "name": "Captured",
+        "flags": 10,
+        "parameters": [
+          43,
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "class": "mmui::ScreenShotClientService",
+    "strings": [
+      "mmui::ScreenShotClientService"
+    ],
+    "stringdata_rva": "0xb3b4248",
+    "static_metaobject_rva": "0x905c318",
+    "static_metacall_rva": "0xaf20",
+    "parent_metaobject_rva": "0x9056308",
+    "methods": []
+  },
+  {
+    "class": "weshot::WeShot",
+    "strings": [
+      "weshot::WeShot",
+      "signalPixmap",
+      "",
+      "path",
+      "exec",
+      "trigger",
+      "QWidget*",
+      "window",
+      "from",
+      "session_id",
+      "clear"
+    ],
+    "stringdata_rva": "0xb3ad460",
+    "static_metaobject_rva": "0x9057818",
+    "static_metacall_rva": "0x8d5640",
+    "parent_metaobject_rva": "0x8fb8908",
+    "methods": [
+      {
+        "index": 0,
+        "name": "signalPixmap",
+        "flags": 6,
+        "parameters": [
+          43,
+          10,
+          3
+        ]
+      },
+      {
+        "index": 1,
+        "name": "exec",
+        "flags": 6,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 2,
+        "name": "trigger",
+        "flags": 10,
+        "parameters": [
+          43,
+          2147483654,
+          2,
+          10,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "index": 3,
+        "name": "trigger",
+        "flags": 42,
+        "parameters": [
+          43,
+          2147483654,
+          2,
+          7,
+          8
+        ]
+      },
+      {
+        "index": 4,
+        "name": "clear",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      }
+    ]
+  }
+]

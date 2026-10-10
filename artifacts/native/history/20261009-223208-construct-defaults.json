@@ -1,0 +1,14 @@
+{
+  "exit_code": 3221225501,
+  "stdout": "stage=load-library\r\nmodule_base=00007FFC70690000\r\nstage=qapplication-constructor\r\nqapplication=000001AE31A30000\r\nhost_only_patch=baa880 size=12\r\nhost_only_patch=1d60a53 size=12\r\nhost_only_patch=1d6bdcf size=5\r\nstage=screenshoter-constructor\r\n",
+  "stderr": "",
+  "timeout": false,
+  "mode": "construct-defaults",
+  "hold_seconds": 2,
+  "observed_at": "2026-10-09T22:32:08.692172+08:00",
+  "dll_sha256": "88eabf78f961e0abe26b397521b05f4ba6cd752727fb9db74a2b3f660b0400f2",
+  "weixin_pids_before": [],
+  "weixin_pids_after": [],
+  "client_absent_at_both_snapshots": true,
+  "note": "Own host only, no WeChatMain call; no existing-process injection or on-disk patch. Defaults modes temporarily patch six service dependencies in this child only. Client absence snapshots do not prove full feature acceptance."
+}

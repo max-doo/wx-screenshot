@@ -1,0 +1,23 @@
+{
+  "version": "4.1.15.53",
+  "exit_code": 0,
+  "weixin_pids_before": [],
+  "weixin_pids_after": [],
+  "native_long_window_constructed": true,
+  "native_long_start_returned": true,
+  "native_long_class_observed": true,
+  "synthetic_splice": {
+    "input_width": 320,
+    "input_height": 240,
+    "known_vertical_offset": 180,
+    "output_width": 320,
+    "output_height": 420,
+    "mismatched_pixels": 0
+  },
+  "actual_scrolling_verified": false,
+  "opencv_offset_detection_verified": false,
+  "long_result_clipboard_verified": false,
+  "production_files_modified": false,
+  "mouse_keyboard_input_generated": false,
+  "visual_review": false
+}

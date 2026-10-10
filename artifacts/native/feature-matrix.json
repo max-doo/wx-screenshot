@@ -1,0 +1,98 @@
+[
+  {
+    "feature": "ocr",
+    "exit_code": 3,
+    "timeout": false,
+    "returned": false,
+    "exceptions": [
+      "first_exception=c0000005 phase=native-feature-probe rva=1d62ad5 rax=0 rcx=21e1f012970",
+      "exception=c0000005 phase=native-feature-probe address=00007FFC689D2AD5 module_rva=1d62ad5"
+    ],
+    "stderr": ""
+  },
+  {
+    "feature": "long",
+    "exit_code": 3,
+    "timeout": false,
+    "returned": false,
+    "exceptions": [
+      "first_exception=c0000005 phase=native-feature-probe rva=1d42e3a rax=0 rcx=f424cff5d0",
+      "exception=c0000005 phase=native-feature-probe address=00007FFC689B2E3A module_rva=1d42e3a"
+    ],
+    "stderr": ""
+  },
+  {
+    "feature": "save",
+    "exit_code": 3,
+    "timeout": false,
+    "returned": false,
+    "exceptions": [
+      "first_exception=c0000005 phase=native-feature-probe rva=1d65a18 rax=0 rcx=2",
+      "exception=c0000005 phase=native-feature-probe address=00007FFC689D5A18 module_rva=1d65a18"
+    ],
+    "stderr": ""
+  },
+  {
+    "feature": "pin",
+    "exit_code": 3,
+    "timeout": false,
+    "returned": false,
+    "exceptions": [
+      "first_exception=c0000005 phase=native-feature-probe rva=17de04 rax=0 rcx=29137370000",
+      "exception=c0000005 phase=native-feature-probe address=00007FFC66DEDE04 module_rva=17de04"
+    ],
+    "stderr": ""
+  },
+  {
+    "feature": "translate",
+    "exit_code": 3,
+    "timeout": false,
+    "returned": false,
+    "exceptions": [
+      "first_exception=c0000005 phase=native-feature-probe rva=1d63b61 rax=0 rcx=0",
+      "exception=c0000005 phase=native-feature-probe address=00007FFC689D3B61 module_rva=1d63b61"
+    ],
+    "stderr": ""
+  },
+  {
+    "feature": "ai",
+    "exit_code": 3,
+    "timeout": false,
+    "returned": false,
+    "exceptions": [
+      "first_exception=c0000005 phase=native-feature-probe rva=1d67330 rax=0 rcx=2",
+      "exception=c0000005 phase=native-feature-probe address=00007FFC689D7330 module_rva=1d67330"
+    ],
+    "stderr": ""
+  },
+  {
+    "feature": "aimosaic",
+    "exit_code": 3,
+    "timeout": false,
+    "returned": false,
+    "exceptions": [
+      "first_exception=c0000005 phase=native-feature-probe rva=1d64ca8 rax=0 rcx=1a71f8734b0",
+      "exception=c0000005 phase=native-feature-probe address=00007FFC689D4CA8 module_rva=1d64ca8"
+    ],
+    "stderr": ""
+  },
+  {
+    "feature": "qrcode",
+    "exit_code": 3,
+    "timeout": false,
+    "returned": false,
+    "exceptions": [
+      "first_exception=c0000005 phase=native-feature-probe rva=1d61c43 rax=0 rcx=26083f44c10",
+      "exception=c0000005 phase=native-feature-probe address=00007FFC689D1C43 module_rva=1d61c43"
+    ],
+    "stderr": ""
+  },
+  {
+    "feature": "cancel",
+    "exit_code": 0,
+    "timeout": false,
+    "returned": true,
+    "exceptions": [],
+    "stderr": ""
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "exit_code": 3,
+  "stdout": "stage=load-library\r\nmodule_base=00007FFC66C70000\r\nstage=qapplication-constructor\r\nqapplication=0000024DB3F90000\r\nhost_only_patch=baa880 size=12\r\nhost_only_patch=1d68ac5 size=5\r\nhost_only_patch=1d68e60 size=5\r\nhost_only_patch=1d5381a size=15\r\nhost_only_patch=1d56050 size=1\r\nhost_only_patch=1d60a53 size=12\r\nhost_only_patch=4281a11 size=7\r\nhost_only_patch=1d6bdcf size=5\r\nhost_only_patch=1d6c098 size=5\r\nhost_only_patch=1d6c2df size=5\r\nhost_only_patch=1d6c4fd size=5\r\nhost_only_patch=1d6c77f size=5\r\nstage=screenshot-style-initializer\r\nnative_toolbar_size=32,32\r\nstage=screenshoter-constructor\r\nscreenshoter=0000024DB4120000 vtable=00007FFC6FFE9A98\r\nstage=screenshoter-start\r\nstage=start-returned\r\npixmap_offset=e8 width=2560 height=1440\r\npixmap_offset=108 width=0 height=0\r\ncaptured_image_width=2560 height=1440 depth=32 sampled_pixels=256 samples_different_from_first=225\r\nvisible_own_window=00000000001F0C1A class=Qt51514QWindowIcon rect=0,0,2560,1440\r\nvisible_own_window_count=1\r\nstage=selection-handler-integration-probe\r\nstage=selection-handler-returned\r\npixmap_offset=e8 width=2560 height=1440\r\npixmap_offset=108 width=0 height=0\r\ncaptured_image_width=2560 height=1440 depth=32 sampled_pixels=256 samples_different_from_first=225\r\nvisible_own_window=00000000001F0C1A class=Qt51514QWindowIcon rect=0,0,2560,1440\r\nvisible_own_window_count=1\r\nnative_control_class=weshot::WeShotEditormenu\r\nnative_control_class=weshot::ButtonGroup\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_toolbar_controls=19\r\nrender_scene=0000024DBBDB62A0 render_view=0000024DB9103CE0\r\nnative_feature=save rva=1d658e0 context=0000024DB5CC17B0 service=0000000000000000\r\nstage=native-feature-probe\r\nfirst_exception=c0000005 phase=native-feature-probe rva=1d65a18 rax=0 rcx=2\r\nexception=c0000005 phase=native-feature-probe address=00007FFC689D5A18 module_rva=1d65a18\r\nstack[0]=7ffc689d5a18 module_rva=1d65a18\r\nstack[1]=7ff7d6d4e1c2 module_rva=fffffffb700de1c2\r\nstack[2]=7ff7d6cd7fb9 module_rva=fffffffb70067fb9\r\nstack[3]=7ff7d6cd91c8 module_rva=fffffffb700691c8\r\nstack[4]=7ffd873b7374 module_rva=120747374\r\nstack[5]=7ffd887bcc91 module_rva=121b4cc91\r\n",
+  "stderr": "",
+  "timeout": false,
+  "mode": "feature-defaults",
+  "feature": "save",
+  "hold_seconds": 1,
+  "observed_at": "2026-10-09T23:19:44.080458+08:00",
+  "supported_version": "4.1.15.53",
+  "weixin_pids_before": [],
+  "dll_path": "D:\\Program Files (x86)\\Tencent\\Weixin\\4.1.15.53\\Weixin.dll",
+  "dll_sha256": "88eabf78f961e0abe26b397521b05f4ba6cd752727fb9db74a2b3f660b0400f2",
+  "error": "截图宿主启动或运行失败，退出码 3。详情已写入日志。",
+  "weixin_pids_after": [],
+  "client_absent_at_both_snapshots": true,
+  "note": "Own host only; no WeChatMain call, injection or on-disk patch. Defaults modes adapt service dependencies in this child and initialize native screenshot styles. Select/copy/edit probes set own object state and call native methods without mouse/key automation. Clipboard evidence, when present, is read after host exit; physical UI interaction remains unverified."
+}

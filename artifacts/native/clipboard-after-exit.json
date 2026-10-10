@@ -1,0 +1,12 @@
+{
+  "stage": "after-host-exit",
+  "sequence": 2200,
+  "bitmap": true,
+  "dibv5": true,
+  "handle_obtained": true,
+  "header_size": 124,
+  "width": 320,
+  "height": 240,
+  "allocated_bytes": 230524,
+  "passed": true
+}

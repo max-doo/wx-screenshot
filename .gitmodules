@@ -1,0 +1,3 @@
+[submodule "artifacts/references/wechat-ocr"]
+	path = artifacts/references/wechat-ocr
+	url = https://github.com/swigger/wechat-ocr.git

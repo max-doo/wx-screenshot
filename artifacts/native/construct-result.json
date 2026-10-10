@@ -1,0 +1,24 @@
+{
+  "exit_code": 3,
+  "stdout": "stage=load-library\r\nmodule_base=00007FFC709E0000 qapp_before=0000000000000000\r\nstage=qapplication-constructor\r\nqapp_after=000001C2D90D0000\r\nstage=primary-screen\r\nprimary_screen=0000000000000000\r\nstage=screenshoter-constructor\r\nexception=c0000005 phase=screenshoter-constructor address=00007FFC715A390B module_rva=bc390b\r\nstack[0]=7ffc715a390b module_rva=bc390b\r\nstack[1]=7ffc715a4c9c module_rva=bc4c9c\r\nstack[2]=7ffc726e44d2 module_rva=1d044d2\r\nstack[3]=7ffc726e5411 module_rva=1d05411\r\nstack[4]=7ffc726e522b module_rva=1d0522b\r\nstack[5]=7ffc726f2f1c module_rva=1d12f1c\r\nstack[6]=7ff695b1780d module_rva=fffffffa2513780d\r\nstack[7]=7ff695b17ca6 module_rva=fffffffa25137ca6\r\nstack[8]=7ff695b180c8 module_rva=fffffffa251380c8\r\nstack[9]=7ffd873b7374 module_rva=1169d7374\r\nstack[10]=7ffd887bcc91 module_rva=117ddcc91\r\n",
+  "stderr": "",
+  "timeout": false,
+  "mode": "construct",
+  "observed_at": "2026-10-09T22:05:13.576373+08:00",
+  "dll_sha256": "8f7406a8a465e851ee10eaecccb572d0e5b4e00d480c770938c714c396097b74",
+  "weixin_pids_before": [
+    27164,
+    28240,
+    28652,
+    29332,
+    29504
+  ],
+  "weixin_pids_after": [
+    27164,
+    28240,
+    28652,
+    29332,
+    29504
+  ],
+  "note": "Own host only, no WeChatMain call. Existing Weixin remains running; this is not a client-exited acceptance test."
+}

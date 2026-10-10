@@ -1,0 +1,27 @@
+{
+  "exit_code": 0,
+  "stdout": "dll_sha256=88eabf78f961e0abe26b397521b05f4ba6cd752727fb9db74a2b3f660b0400f2\r\nstage=load-library\r\nmodule_base=00007FFBADE30000\r\nstage=qapplication-constructor\r\nqapplication=000001F23BC20000\r\nhost_only_patch=baa880 size=12\r\nhost_only_patch=1d68ac5 size=5\r\nhost_only_patch=1d68e60 size=5\r\nhost_only_patch=1d5381a size=15\r\nhost_only_patch=1d56050 size=1\r\nhost_only_patch=1d60a53 size=12\r\nhost_only_patch=4281a11 size=7\r\nhost_only_patch=1d6bdcf size=5\r\nhost_only_patch=1d6c098 size=5\r\nhost_only_patch=1d6c2df size=5\r\nhost_only_patch=1d6c4fd size=5\r\nhost_only_patch=1d6c77f size=5\r\nhost_only_patch=1d62890 size=1\r\nhost_only_patch=1d63200 size=1\r\nhost_only_patch=1d658e0 size=1\r\nhost_only_patch=1d67b90 size=1\r\nhost_only_patch=1d633d0 size=1\r\nhost_only_patch=1d67160 size=1\r\nhost_only_patch=1d671f0 size=1\r\nhost_only_patch=1d645c0 size=1\r\nhost_only_patch=1d61a90 size=1\r\nhost_only_patch=8d3e80 size=1\r\nhost_only_patch=8d3ea0 size=1\r\nhost_only_patch=8d3f30 size=1\r\nbasic_features_only=1 advanced_commands_blocked=12\r\nstage=screenshot-style-initializer\r\nnative_toolbar_size=32,32\r\nstage=screenshoter-constructor\r\nscreenshoter=000001F23BC90000 vtable=00007FFBB71A9A98\r\nstage=screenshoter-start\r\nstage=start-returned\r\npixmap_offset=e8 width=2560 height=1440\r\npixmap_offset=108 width=0 height=0\r\ncaptured_image_width=2560 height=1440 depth=32 sampled_pixels=256 samples_different_from_first=225\r\nvisible_own_window=00000000001307AA class=Qt51514QWindowIcon rect=0,0,2560,1440\r\nvisible_own_window_count=1\r\nstage=selection-handler-integration-probe\r\nstage=selection-handler-returned\r\npixmap_offset=e8 width=2560 height=1440\r\npixmap_offset=108 width=0 height=0\r\ncaptured_image_width=2560 height=1440 depth=32 sampled_pixels=256 samples_different_from_first=225\r\nvisible_own_window=00000000001307AA class=Qt51514QWindowIcon rect=0,0,2560,1440\r\nvisible_own_window_count=1\r\nnative_control_class=weshot::WeShotEditormenu\r\nnative_control_class=weshot::ButtonGroup\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_control_class=mmui::XButton\r\nnative_toolbar_controls=19\r\nrender_scene=000001F243BDC270 render_view=000001F2408DC9B0\r\nstage=native-rectangle-probe\r\nnative_rectangle_item=000001F2407E6C40\r\nnative_tool_id=1\r\nnative_edit_completion_counters=1,1\r\nstage=native-rectangle-returned\r\nstage=native-copy-probe\r\nclipboard_sequence_before=170 after=188 bitmap=1 dib=1 dibv5=1\r\nstage=native-copy-returned\r\npixmap_offset=e8 width=0 height=0\r\npixmap_offset=108 width=320 height=240\r\nvisible_own_window=00000000001307AA class=Qt51514QWindowIcon rect=0,0,2560,1440\r\nvisible_own_window_count=1\r\nnative_rectangle_changed_pixels=1760\r\nstage=screenshoter-exit\r\npixmap_offset=e8 width=0 height=0\r\npixmap_offset=108 width=320 height=240\r\nvisible_own_window=00000000001307AA class=Qt51514QWindowIcon rect=0,0,2560,1440\r\nvisible_own_window_count=1\r\nstage=exit-returned\r\npixmap_offset=e8 width=0 height=0\r\npixmap_offset=108 width=320 height=240\r\nvisible_own_window=00000000001307AA class=Qt51514QWindowIcon rect=0,0,2560,1440\r\nvisible_own_window_count=1\r\nstage=persist-clipboard\r\nclipboard_flush_hresult=00000000\r\nstage=done\r\n",
+  "stderr": "",
+  "timeout": false,
+  "mode": "edit-basic-defaults",
+  "feature": "",
+  "tool": "rectangle",
+  "hold_seconds": 1,
+  "observed_at": "2026-10-10T09:51:58.319098+08:00",
+  "supported_version": "4.1.15.53",
+  "weixin_pids_before": [],
+  "dll_path": "D:\\Program Files (x86)\\Tencent\\Weixin\\4.1.15.53\\Weixin.dll",
+  "dll_sha256": "88eabf78f961e0abe26b397521b05f4ba6cd752727fb9db74a2b3f660b0400f2",
+  "clipboard_after_host_exit": {
+    "sequence": 190,
+    "bitmap_available": true,
+    "header_size": 124,
+    "width": 320,
+    "height": 240,
+    "allocated_bytes": 230524,
+    "windows_bitmap_read_rows": 240
+  },
+  "weixin_pids_after": [],
+  "client_absent_at_both_snapshots": true,
+  "note": "Own host only; no WeChatMain call, injection or on-disk patch. Defaults modes adapt service dependencies in this child and initialize native screenshot styles. Select/copy/edit probes set own object state and call native methods without mouse/key automation. Clipboard evidence, when present, is read after host exit; physical UI interaction remains unverified."
+}

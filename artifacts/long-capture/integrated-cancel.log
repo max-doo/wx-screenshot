@@ -1,0 +1,112 @@
+已校验微信 4.1.15.53，正在运行原生截图宿主。
+dll_sha256=88eabf78f961e0abe26b397521b05f4ba6cd752727fb9db74a2b3f660b0400f2
+stage=load-library
+module_base=00007FFBA1D30000
+stage=qapplication-constructor
+qapplication=0000028BD0BC0000
+host_only_patch=baa880 size=12
+host_only_patch=1d68ac5 size=5
+host_only_patch=1d68e60 size=5
+host_only_patch=1d5381a size=15
+host_only_patch=1d56050 size=1
+host_only_patch=1d60a53 size=12
+host_only_patch=4281a11 size=7
+host_only_patch=1d6bdcf size=5
+host_only_patch=1d6c098 size=5
+host_only_patch=1d6c2df size=5
+host_only_patch=1d6c4fd size=5
+host_only_patch=1d6c77f size=5
+host_only_patch=1d62890 size=12
+host_only_patch=1d68ac5 size=5
+host_only_patch=1d68e39 size=5
+host_only_patch=1d3f04c size=10
+host_only_patch=1d40fe4 size=10
+host_only_patch=1d3ffbe size=5
+host_only_patch=1d463cf size=5
+host_only_patch=1d42e00 size=12
+host_only_patch=1d41c50 size=12
+host_only_patch=1d41720 size=12
+host_only_patch=1d41c20 size=12
+host_only_patch=1d41d00 size=12
+long_capture_enabled=1 os_build=19045
+host_only_patch=1d658e0 size=1
+host_only_patch=1d67b90 size=1
+host_only_patch=1d633d0 size=1
+host_only_patch=1d67160 size=1
+host_only_patch=1d671f0 size=1
+host_only_patch=1d645c0 size=1
+host_only_patch=1d61a90 size=1
+host_only_patch=8d3e80 size=1
+host_only_patch=8d3ea0 size=1
+host_only_patch=8d3f30 size=1
+basic_features_only=1 advanced_commands_blocked=10
+stage=screenshot-style-initializer
+native_toolbar_size=32,32
+stage=screenshoter-constructor
+screenshoter=0000028BD0C30000 vtable=00007FFBAB0A9A98
+stage=screenshoter-start
+stage=start-returned
+pixmap_offset=e8 width=2560 height=1440
+pixmap_offset=108 width=0 height=0
+captured_image_width=2560 height=1440 depth=32 sampled_pixels=256 samples_different_from_first=225
+visible_own_window=0000000000470412 class=Qt51514QWindowIcon rect=0,0,2560,1440
+visible_own_window_count=1
+stage=selection-handler-integration-probe
+stage=selection-handler-returned
+pixmap_offset=e8 width=2560 height=1440
+pixmap_offset=108 width=0 height=0
+captured_image_width=2560 height=1440 depth=32 sampled_pixels=256 samples_different_from_first=225
+visible_own_window=0000000000470412 class=Qt51514QWindowIcon rect=0,0,2560,1440
+visible_own_window_count=1
+ocr_toolbar_button_present=1 disabled=0 state_flags=0
+native_control_class=weshot::WeShotEditormenu
+native_control_class=weshot::ButtonGroup
+native_control_class=mmui::XButton
+native_control_class=mmui::XButton
+native_control_class=mmui::XButton
+native_control_class=mmui::XButton
+native_control_class=mmui::XButton
+native_control_class=mmui::XButton
+native_control_class=mmui::XButton
+native_control_class=mmui::XButton
+native_control_class=mmui::XButton
+native_control_class=mmui::XButton
+native_control_class=mmui::XButton
+native_control_class=mmui::XButton
+native_control_class=mmui::XButton
+native_control_class=mmui::XButton
+native_control_class=mmui::XButton
+native_control_class=mmui::XButton
+native_control_class=mmui::XButton
+native_toolbar_controls=19
+render_scene=0000028BD8B202E0 render_view=0000028BD5FB5FC0
+native_feature=long rva=1d63200 context=0000028BD0D4B660 service=0000000000000000
+stage=native-feature-probe
+stage=long-local-launch
+long_selection_rect=478,246,1557,1171
+stage=long-start-returned
+stage=native-feature-returned
+pixmap_offset=e8 width=0 height=0
+pixmap_offset=108 width=0 height=0
+visible_own_window=0000000000060E0E class=Qt51514QWindowToolSaveBits rect=0,0,2560,1440
+visible_own_window=0000000000070E4C class=Qt51514QWindowIcon rect=0,0,2560,1440
+visible_own_window=0000000000470412 class=Qt51514QWindowIcon rect=0,0,2560,1440
+visible_own_window_count=3
+stage=long-finished
+stage=screenshoter-exit
+pixmap_offset=e8 width=0 height=0
+pixmap_offset=108 width=0 height=0
+visible_own_window=0000000000060E0E class=Qt51514QWindowToolSaveBits rect=0,0,2560,1440
+visible_own_window=0000000000070E4C class=Qt51514QWindowIcon rect=0,0,2560,1440
+visible_own_window=0000000000470412 class=Qt51514QWindowIcon rect=0,0,2560,1440
+visible_own_window_count=3
+stage=exit-returned
+pixmap_offset=e8 width=0 height=0
+pixmap_offset=108 width=0 height=0
+visible_own_window=0000000000060E0E class=Qt51514QWindowToolSaveBits rect=0,0,2560,1440
+visible_own_window=0000000000070E4C class=Qt51514QWindowIcon rect=0,0,2560,1440
+visible_own_window=0000000000470412 class=Qt51514QWindowIcon rect=0,0,2560,1440
+visible_own_window_count=3
+stage=done
+宿主运行完成。此结果不代表框选、编辑和复制已通过手动验收。
+本次日志：D:\Project\wx-screenshot\artifacts\native\feature-basic-defaults-long-result.json

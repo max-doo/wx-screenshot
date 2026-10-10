@@ -1,0 +1,24 @@
+{
+  "exit_code": 0,
+  "stdout": "stage=load-library\r\nmodule_base=00007FFC709E0000 qapp_before=0000000000000000\r\nstage=qapplication-constructor\r\nqapp_after=000001B9C5E10000\r\n",
+  "stderr": "",
+  "timeout": false,
+  "mode": "qapp",
+  "observed_at": "2026-10-09T22:05:07.507939+08:00",
+  "dll_sha256": "8f7406a8a465e851ee10eaecccb572d0e5b4e00d480c770938c714c396097b74",
+  "weixin_pids_before": [
+    27164,
+    28240,
+    28652,
+    29332,
+    29504
+  ],
+  "weixin_pids_after": [
+    27164,
+    28240,
+    28652,
+    29332,
+    29504
+  ],
+  "note": "Own host only, no WeChatMain call. Existing Weixin remains running; this is not a client-exited acceptance test."
+}

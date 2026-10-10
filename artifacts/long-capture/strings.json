@@ -1,0 +1,20 @@
+[
+  "AESNI-CBC+SHA1 stitch for x86_64, CRYPTOGAMS by <appro@openssl.org>",
+  "AESNI-CBC+SHA256 stitch for x86_64, CRYPTOGAMS by <appro@openssl.org>",
+  "floorVal -= step(stitchData.xyxy, floorVal) * stitchData.xyxy;",
+  "half2 stitchData = %s;",
+  "half4(%s(%s, noiseVec, stitchData), %s(%s, noiseVec, stitchData),%s(%s, noiseVec, stitchData), %s(%s, noiseVec, stitchData))",
+  "long_screenshot",
+  "longscreenshot_menu_view_style",
+  "longscreenshot_toolbar_button_size",
+  "longscreenshot_use_grabwindow",
+  "longscreenshoter_grab_thread",
+  "longscreenshoter_opencvworker_thread",
+  "longscreenshoter_splice_thread",
+  "stitchData",
+  "stitchData *= half2(2.0);",
+  "wechat_longscreenshot",
+  "wechat_longscreenshot_",
+  "weshot::LongScreenShoter",
+  "weshot::WeShotLongScreenshotmenu"
+]

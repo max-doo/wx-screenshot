@@ -1,0 +1,15 @@
+{
+  "tray_pid": 25776,
+  "processes": [
+    {
+      "pid": 19516,
+      "name": "WxScreenshotHost.exe"
+    },
+    {
+      "pid": 25776,
+      "name": "WxScreenshot.exe"
+    }
+  ],
+  "clipboard_unchanged_during_standby": true,
+  "observed_worker_ready": true
+}

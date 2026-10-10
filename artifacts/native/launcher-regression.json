@@ -1,0 +1,16 @@
+[
+  {
+    "case": "missing-old-version",
+    "passed": true,
+    "exit_code": 2,
+    "error": "微信组件不存在：D:\\Program Files (x86)\\Tencent\\Weixin\\4.1.13.65\\Weixin.dll。可能已随微信更新移除。",
+    "native_host_executed": false
+  },
+  {
+    "case": "unsupported-file",
+    "passed": true,
+    "exit_code": 2,
+    "error": "微信组件不兼容：检测到 native，当前仅适配 4.1.15.53 的已验证文件。已停止调用，需重新适配。",
+    "native_host_executed": false
+  }
+]

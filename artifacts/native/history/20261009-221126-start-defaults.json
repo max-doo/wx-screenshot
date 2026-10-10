@@ -1,0 +1,24 @@
+{
+  "exit_code": 3,
+  "stdout": "stage=load-library\r\nmodule_base=00007FFC709E0000 qapp_before=0000000000000000\r\nstage=qapplication-constructor\r\nqapp_after=0000017EE72B0000\r\nhost_only_patch=bc38d0 size=12\r\nhost_only_patch=1d0b88a size=8\r\nhost_only_patch=1d0783a size=5\r\nhost_only_patch=1d14347 size=12\r\nstage=screenshoter-constructor\r\nscreenshoter=0000017EE7520000 vtable=00007FFC79910028\r\nstage=screenshoter-start\r\nstage=start-returned\r\nexception=c0000005 phase=start-returned address=00007FFC74B490D7 module_rva=41690d7\r\nstack[0]=7ffc74b490d7 module_rva=41690d7\r\nstack[1]=7ffc74b49428 module_rva=4169428\r\nstack[2]=7ffc7270b639 module_rva=1d2b639\r\nstack[3]=7ffc70c4f24e module_rva=26f24e\r\nstack[4]=7ffc70c509a9 module_rva=2709a9\r\nstack[5]=7ffc70f9315a module_rva=5b315a\r\nstack[6]=7ffc71e3fcd8 module_rva=145fcd8\r\nstack[7]=7ffc72705ab0 module_rva=1d25ab0\r\nstack[8]=7ffc71079870 module_rva=699870\r\nstack[9]=7ffc7107c333 module_rva=69c333\r\nstack[10]=7ffc70b2e524 module_rva=14e524\r\nstack[11]=7ffc70b2f5a4 module_rva=14f5a4\r\nstack[12]=7ffc731381dd module_rva=27581dd\r\nstack[13]=7ffc71f2e11c module_rva=154e11c\r\nstack[14]=7ffd884def5c module_rva=117afef5c\r\nstack[15]=7ffd884de684 module_rva=117afe684\r\nstack[16]=7ff74b16c8c4 module_rva=fffffffada78c8c4\r\nstack[17]=7ff74b0fd780 module_rva=fffffffada71d780\r\nstack[18]=7ff74b0f80c8 module_rva=fffffffada7180c8\r\nstack[19]=7ffd873b7374 module_rva=1169d7374\r\nstack[20]=7ffd887bcc91 module_rva=117ddcc91\r\n",
+  "stderr": "",
+  "timeout": false,
+  "mode": "start-defaults",
+  "observed_at": "2026-10-09T22:11:26.485816+08:00",
+  "dll_sha256": "8f7406a8a465e851ee10eaecccb572d0e5b4e00d480c770938c714c396097b74",
+  "weixin_pids_before": [
+    27164,
+    28240,
+    28652,
+    29332,
+    29504
+  ],
+  "weixin_pids_after": [
+    27164,
+    28240,
+    28652,
+    29332,
+    29504
+  ],
+  "note": "Own host only, no WeChatMain call. Existing Weixin remains running; this is not a client-exited acceptance test."
+}

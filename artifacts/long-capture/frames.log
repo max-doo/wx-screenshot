@@ -1,0 +1,59 @@
+dll_sha256=88eabf78f961e0abe26b397521b05f4ba6cd752727fb9db74a2b3f660b0400f2
+host_only_patch=baa880 size=12
+host_only_patch=1d68ac5 size=5
+host_only_patch=1d68e60 size=5
+host_only_patch=1d5381a size=15
+host_only_patch=1d56050 size=1
+host_only_patch=1d60a53 size=12
+host_only_patch=4281a11 size=7
+host_only_patch=1d6bdcf size=5
+host_only_patch=1d6c098 size=5
+host_only_patch=1d6c2df size=5
+host_only_patch=1d6c4fd size=5
+host_only_patch=1d6c77f size=5
+host_only_patch=1d62890 size=12
+host_only_patch=1d68ac5 size=5
+host_only_patch=1d68e39 size=5
+host_only_patch=1d3f04c size=10
+host_only_patch=1d40fe4 size=10
+host_only_patch=1d3ffbe size=5
+host_only_patch=1d463cf size=5
+host_only_patch=1d63200 size=12
+host_only_patch=1d41c50 size=12
+host_only_patch=1d41720 size=12
+host_only_patch=1d41c20 size=12
+host_only_patch=1d41d00 size=12
+host_only_patch=1d41170 size=12
+long_capture_enabled=1 os_build=19045
+host_only_patch=1d658e0 size=1
+host_only_patch=1d67b90 size=1
+host_only_patch=1d633d0 size=1
+host_only_patch=1d67160 size=1
+host_only_patch=1d671f0 size=1
+host_only_patch=1d645c0 size=1
+host_only_patch=1d61a90 size=1
+host_only_patch=8d3e80 size=1
+host_only_patch=8d3ea0 size=1
+host_only_patch=8d3f30 size=1
+basic_features_only=1 advanced_commands_blocked=10
+stage=long-local-launch
+long_selection_rect=100,100,739,579
+stage=long-start-returned
+initial_long_size=640,480
+latest_grab_size=640,480 first=ff000000 scroll=0
+grab_target=100,100,739,579 stopped=0 cv_stopped=0
+scrolled_long_size=640,480
+latest_grab_size=640,480 first=ff4e3296 scroll=120
+grab_target=100,100,739,579 stopped=0 cv_stopped=0
+scrolled_long_size=640,480
+latest_grab_size=640,480 first=ffa46e14 scroll=240
+grab_target=100,100,739,579 stopped=0 cv_stopped=0
+scrolled_long_size=640,480
+latest_grab_size=640,480 first=ff825d0b scroll=360
+grab_target=100,100,739,579 stopped=0 cv_stopped=0
+automatic_scroll_result_width=640 height=480 mismatched_interior_pixels=-1
+long_png_saved=1
+long_clipboard_copy=1 width=640 height=480
+stage=long-finished
+visible_own_window=00000000001209C4 class=WxLongCaptureFixture rect=100,100,740,580
+long_active_after_finish=0 long_copied=1

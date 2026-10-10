@@ -1,0 +1,12 @@
+{
+  "tray_count": 1,
+  "standby_host_count": 1,
+  "standby_host_bytes": [
+    23293952
+  ],
+  "worker_ready": true,
+  "idle_has_visible_window": false,
+  "idle_clipboard_unchanged": true,
+  "keyboard_input_generated": false,
+  "visual_review": false
+}

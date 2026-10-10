@@ -1,0 +1,17 @@
+{
+  "exit_code": 3,
+  "stdout": "stage=load-library\r\nmodule_base=00007FFC66C70000\r\nstage=qapplication-constructor\r\nqapplication=000001DFC2890000\r\nhost_only_patch=baa880 size=12\r\nhost_only_patch=1d68ac5 size=5\r\nhost_only_patch=1d68e60 size=5\r\nhost_only_patch=1d5381a size=15\r\nhost_only_patch=1d56050 size=1\r\nhost_only_patch=1d60a53 size=12\r\nhost_only_patch=4281a11 size=7\r\nhost_only_patch=1d6bdcf size=5\r\nhost_only_patch=1d6c098 size=5\r\nhost_only_patch=1d6c2df size=5\r\nhost_only_patch=1d6c4fd size=5\r\nhost_only_patch=1d6c77f size=5\r\nstage=screenshot-style-initializer\r\nnative_toolbar_size=32,32\r\nstage=screenshoter-constructor\r\nscreenshoter=000001DFC4280000 vtable=00007FFC6FFE9A98\r\nstage=screenshoter-start\r\nstage=start-returned\r\npixmap_offset=e8 width=2560 height=1440\r\npixmap_offset=108 width=0 height=0\r\ncaptured_image_width=2560 height=1440 depth=32 sampled_pixels=256 samples_different_from_first=225\r\nvisible_own_window=0000000001B5113E class=Qt51514QWindowIcon rect=0,0,2560,1440\r\nvisible_own_window_count=1\r\nfirst_exception=c0000005 phase=start-returned rva=1d42e3a rax=0 rcx=42c4f0e7b0\r\nexception=c0000005 phase=start-returned address=00007FFC689B2E3A module_rva=1d42e3a\r\nstack[0]=7ffc689b2e3a module_rva=1d42e3a\r\nstack[1]=7ffc689d3350 module_rva=1d63350\r\nstack[2]=7ffc66f119b4 module_rva=2a19b4\r\nstack[3]=7ffc66f119b4 module_rva=2a19b4\r\nstack[4]=7ffc675808ee module_rva=9108ee\r\nstack[5]=7ffc68adfb5e module_rva=1e6fb5e\r\nstack[6]=7ffc6723d9dd module_rva=5cd9dd\r\nstack[7]=7ffc67324a70 module_rva=6b4a70\r\nstack[8]=7ffc67327bf6 module_rva=6b7bf6\r\nstack[9]=7ffc66dc7584 module_rva=157584\r\nstack[10]=7ffc673253c8 module_rva=6b53c8\r\nstack[11]=7ffc67f93195 module_rva=1323195\r\nstack[12]=7ffc67f91f8b module_rva=1321f8b\r\nstack[13]=7ffc67324a70 module_rva=6b4a70\r\nstack[14]=7ffc67327533 module_rva=6b7533\r\nstack[15]=7ffc66dc7584 module_rva=157584\r\nstack[16]=7ffc66dd7443 module_rva=167443\r\nstack[17]=7ffc674b1a8a module_rva=841a8a\r\nstack[18]=7ffc681abcd8 module_rva=153bcd8\r\nstack[19]=7ffd884def5c module_rva=12186ef5c\r\nstack[20]=7ffd884de684 module_rva=12186e684\r\nstack[21]=7ff7610ce444 module_rva=fffffffafa45e444\r\nstack[22]=7ff7610600c9 module_rva=fffffffafa3f00c9\r\nstack[23]=7ff7610591c8 module_rva=fffffffafa3e91c8\r\n",
+  "stderr": "QFont::setPointSizeF: Point size <= 0 (0.000000), must be greater than 0\r\n",
+  "timeout": false,
+  "mode": "start-defaults",
+  "hold_seconds": 60,
+  "observed_at": "2026-10-09T23:09:04.688838+08:00",
+  "supported_version": "4.1.15.53",
+  "weixin_pids_before": [],
+  "dll_path": "D:\\Program Files (x86)\\Tencent\\Weixin\\4.1.15.53\\Weixin.dll",
+  "dll_sha256": "88eabf78f961e0abe26b397521b05f4ba6cd752727fb9db74a2b3f660b0400f2",
+  "error": "截图宿主启动或运行失败，退出码 3。详情已写入日志。",
+  "weixin_pids_after": [],
+  "client_absent_at_both_snapshots": true,
+  "note": "Own host only; no WeChatMain call, injection or on-disk patch. Defaults modes adapt service dependencies in this child and initialize native screenshot styles. Select/copy/edit probes set own object state and call native methods without mouse/key automation. Clipboard evidence, when present, is read after host exit; physical UI interaction remains unverified."
+}

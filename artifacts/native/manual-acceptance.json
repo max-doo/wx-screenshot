@@ -1,0 +1,9 @@
+{
+  "date": "2026-10-09",
+  "source": "User report in current chat",
+  "basic_capture_and_paste": true,
+  "toolbar_and_drawing": true,
+  "long_screenshot_available": false,
+  "ocr_button_available": false,
+  "note": "User tested the existing screenshot launcher. OCR engine proof is separate from toolbar integration."
+}

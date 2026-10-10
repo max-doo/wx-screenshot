@@ -1,0 +1,24 @@
+{
+  "exit_code": 0,
+  "stdout": "stage=load-library\r\nmodule_base=00007FFC709E0000 qapp_before=0000000000000000\r\nstage=qapplication-constructor\r\nqapp_after=0000020F78B90000\r\nhost_only_patch=bc38d0 size=12\r\nhost_only_patch=1d0b88a size=8\r\nhost_only_patch=1d0783a size=5\r\nhost_only_patch=1d14347 size=12\r\nstage=screenshoter-constructor\r\nscreenshoter=0000020F7A470000 vtable=00007FFC79910028\r\n",
+  "stderr": "",
+  "timeout": false,
+  "mode": "construct-defaults",
+  "observed_at": "2026-10-09T22:11:21.803152+08:00",
+  "dll_sha256": "8f7406a8a465e851ee10eaecccb572d0e5b4e00d480c770938c714c396097b74",
+  "weixin_pids_before": [
+    27164,
+    28240,
+    28652,
+    29332,
+    29504
+  ],
+  "weixin_pids_after": [
+    27164,
+    28240,
+    28652,
+    29332,
+    29504
+  ],
+  "note": "Own host only, no WeChatMain call. Existing Weixin remains running; this is not a client-exited acceptance test."
+}

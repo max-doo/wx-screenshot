@@ -1,0 +1,28 @@
+{
+  "observed_at": "2026-10-09T23:16:26.572817+08:00",
+  "client_pids_before": [],
+  "ocr_dll": "C:\\Users\\DMX\\AppData\\Roaming\\Tencent\\xwechat\\XPlugin\\Plugins\\WeChatOcr\\8096\\extracted\\wxocr.dll",
+  "ocr_sha256": "bc1e6c3270107d78dec3bc5ce3b1465e7b3d3b7e7813987cca65ae277c4563e4",
+  "account_environment": "isolated task APPDATA and LOCALAPPDATA; explicit model folder only",
+  "network_condition": "socket,WSASocketA,WSASocketW denied in own OCR worker; no machine-wide network changes",
+  "timeout": true,
+  "exit_code": 1,
+  "stdout": "ocr_worker_socket_block_selftest=1\r\nocr_worker_core_weixin_loaded=0\r\nocr_message_id=10001 size=2\r\nocr_send_request=10010 bytes=64\r\nocr_request_sent=1\r\n[XNet:::::0] DNN optimizing model\r\n\r\n[XNet:::::0] DNN optimizing model done in: 2.0325ms\r\n\r\n[XNet:::::0] DNN compiling model\r\n\r\n[XNet:::::0] DNN compiling model done in: 7.8219ms\r\n\r\n[XNet:::::0] DNN planning memory\r\n\r\n[XNet:::::0] DNN planning memory done in: 0.0825ms\r\n\r\n[XNet:::::0] DNN optimizing model\r\n\r\n[XNet:::::0] DNN optimizing model done in: 1.3737ms\r\n\r\n[XNet:::::0] DNN compiling model\r\n\r\n[XNet:::::0] DNN compiling model done in: 8.9863ms\r\n\r\n[XNet:::::0] DNN planning memory\r\n\r\n[XNet:::::0] DNN planning memory done in: 0.0526ms\r\n\r\n[XNet:::::0] DNN optimizing model\r\n\r\n[XNet:::::0] DNN optimizing model done in: 1.3695ms\r\n\r\n[XNet:::::0] DNN compiling model\r\n\r\n[XNet:::::0] DNN compiling model done in: 8.6771ms\r\n\r\n[XNet:::::0] DNN planning memory\r\n\r\n[XNet:::::0] DNN planning memory done in: 0.0541ms\r\n\r\n[WeVision][I][F:\\devops-wv\\workspace\\p-bd46554ed92a497bbd9d7bdbb2d520bc\\src\\src\\modules\\ocr\\paragraph_recognizer.cc](25): [ParagraphRecognizer] Using new detection\r\n[XNet:::::0] DNN optimizing model\r\n\r\n[XNet:::::0] DNN optimizing model done in: 1.9235ms\r\n\r\n[XNet:::::0] DNN compiling model\r\n\r\n[XNet:::::0] DNN compiling model done in: 2.2411ms\r\n\r\n[XNet:::::0] DNN planning memory\r\n\r\n[XNet:::::0] DNN planning memory done in: 0.0767ms\r\n\r\n[XNet:::::0] DNN optimizing model\r\n\r\n[XNet:::::0] DNN optimizing model done in: 0.1148ms\r\n\r\n[XNet:::::0] DNN compiling model\r\n\r\n[XNet:::::0] DNN compiling model done in: 1.5298ms\r\n\r\n[XNet:::::0] DNN planning memory\r\n\r\n[XNet:::::0] DNN planning memory done in: 0.0107ms\r\n\r\n[XNet:::::0] DNN optimizing model\r\n\r\n[XNet:::::0] DNN optimizing model done in: 0.8804ms\r\n\r\n[XNet:::::0] DNN compiling model\r\n\r\n[XNet:::::0] DNN compiling model done in: 1.7219ms\r\n\r\n[XNet:::::0] DNN planning memory\r\n\r\n[XNet:::::0] DNN planning memory done in: 0.0462ms\r\n\r\n[qbar::F:\\devops-wv\\workspace\\p-8f7a82cf63c54fb084f58cf6e2927958\\src\\Src\\QBar\\QBarDecode.cpp::Init:248] QBar Init success.try_video=0, detect_net init=1, super_resolution_net init=1 is_enable_cls=170\r\n\r\n[qbar::F:\\devops-wv\\workspace\\p-8f7a82cf63c54fb084f58cf6e2927958\\src\\Src\\QBar\\QBarDecode.cpp::Init:253] [QBar] Line 253, optSR 0, optDet 0, sr model path C:\\Users\\DMX\\AppData\\Roaming\\Tencent\\xwechat\\XPlugin\\Plugins\\WeChatOcr\\8096\\extracted\\DeepSR_REPSR_R_M4C16_Flip_ep24.xnet, det model path C:\\Users\\DMX\\AppData\\Roaming\\Tencent\\xwechat\\XPlugin\\Plugins\\WeChatOcr\\8096\\extracted\\QBarDetV1.7.0.26.xnet\r\n\r\n[XNet:::::0] DNN optimizing model\r\n\r\n[XNet:::::0] DNN optimizing model done in: 0.6424ms\r\n\r\n[XNet:::::0] DNN compiling model\r\n\r\n[XNet:::::0] DNN compiling model done in: 3.142ms\r\n\r\n[XNet:::::0] DNN planning memory\r\n\r\n[XNet:::::0] DNN planning memory done in: 0.0406ms\r\n\r\n[XNet:::::0] DNN optimizing model\r\n\r\n[XNet:::::0] DNN optimizing model done in: 0.849ms\r\n\r\n[XNet:::::0] DNN compiling model\r\n\r\n[XNet:::::0] Operand 57 will also be used by Op 82, so it cannot be aliased with operand 60\r\n\r\n[XNet:::::0] DNN compiling model done in: 6.3776ms\r\n\r\n[XNet:::::0] DNN planning memory\r\n\r\n[XNet:::::0] DNN planning memory done in: 0.091ms\r\n\r\n[INFO   ] DNN optimizing model\r\n[INFO   ] DNN optimizing model done in: 1.3196ms\r\n[INFO   ] DNN compiling model\r\n[INFO   ] DNN compiling model done in: 66.2128ms\r\n[INFO   ] DNN planning memory\r\n[INFO   ] DNN planning memory done in: 0.0527ms\r\nocr_message_id=10011 size=1748\r\n",
+  "stderr": "",
+  "children": [
+    {
+      "pid": 48928,
+      "name": "OcrWorkerProbe.exe",
+      "cmdline": [
+        "D:\\Project\\wx-screenshot\\artifacts\\ocr\\OcrWorkerProbe.exe",
+        "--app-path=C:\\Users\\DMX\\AppData\\Roaming\\Tencent\\xwechat\\XPlugin\\Plugins\\WeChatOcr\\8096\\extracted",
+        "--no-sandbox",
+        "--type=wxocr",
+        "--user-lib-dir=D:\\Program Files (x86)\\Tencent\\Weixin\\4.1.15.53",
+        "--mojo-platform-channel-handle=684"
+      ]
+    }
+  ],
+  "observed_worker_inet_connections": [],
+  "client_pids_after": []
+}

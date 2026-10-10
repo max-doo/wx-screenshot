@@ -1,0 +1,17 @@
+{
+  "exit_code": 2,
+  "stdout": "",
+  "stderr": "",
+  "timeout": false,
+  "mode": "load",
+  "hold_seconds": 2,
+  "observed_at": "2026-10-09T22:37:29.495357+08:00",
+  "supported_version": "4.1.15.53",
+  "weixin_pids_before": [],
+  "dll_path": "D:\\Project\\wx-screenshot\\artifacts\\native\\NativeHost.exe",
+  "dll_sha256": "63ddd853a0174c470baf946fedfca4a017870ad8f8056ad289efdd7a84f32f96",
+  "error": "微信组件不兼容：检测到 native，当前仅适配 4.1.15.53 的已验证文件。已停止调用，需重新适配。",
+  "weixin_pids_after": [],
+  "client_absent_at_both_snapshots": true,
+  "note": "Own host only; no WeChatMain call, existing-process injection or on-disk patch. Defaults modes adapt six dependencies in this child only. Process snapshots and window/image evidence do not prove selection/editing/clipboard acceptance."
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+artifacts/research-deps/
+artifacts/app/benchmark-work/
+artifacts/app/cold/
+*.obj
+*.pdb
+*.ilk
+artifacts/native/work/

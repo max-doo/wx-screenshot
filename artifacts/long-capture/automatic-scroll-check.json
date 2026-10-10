@@ -1,0 +1,16 @@
+{
+  "weixin_pids_before": [],
+  "exit_code": 0,
+  "stdout": "dll_sha256=88eabf78f961e0abe26b397521b05f4ba6cd752727fb9db74a2b3f660b0400f2\r\nhost_only_patch=baa880 size=12\r\nhost_only_patch=1d68ac5 size=5\r\nhost_only_patch=1d68e60 size=5\r\nhost_only_patch=1d5381a size=15\r\nhost_only_patch=1d56050 size=1\r\nhost_only_patch=1d60a53 size=12\r\nhost_only_patch=4281a11 size=7\r\nhost_only_patch=1d6bdcf size=5\r\nhost_only_patch=1d6c098 size=5\r\nhost_only_patch=1d6c2df size=5\r\nhost_only_patch=1d6c4fd size=5\r\nhost_only_patch=1d6c77f size=5\r\nhost_only_patch=1d62890 size=12\r\nhost_only_patch=1d68ac5 size=5\r\nhost_only_patch=1d68e39 size=5\r\nhost_only_patch=1d3f04c size=10\r\nhost_only_patch=1d40fe4 size=10\r\nhost_only_patch=1d3ffbe size=5\r\nhost_only_patch=1d463cf size=5\r\nhost_only_patch=1d63200 size=12\r\nhost_only_patch=1d41c50 size=12\r\nhost_only_patch=1d41720 size=12\r\nhost_only_patch=1d41c20 size=12\r\nhost_only_patch=1d41d00 size=12\r\nhost_only_patch=1d41170 size=12\r\nlong_capture_enabled=1 os_build=19045\r\nhost_only_patch=1d658e0 size=1\r\nhost_only_patch=1d67b90 size=1\r\nhost_only_patch=1d633d0 size=1\r\nhost_only_patch=1d67160 size=1\r\nhost_only_patch=1d671f0 size=1\r\nhost_only_patch=1d645c0 size=1\r\nhost_only_patch=1d61a90 size=1\r\nhost_only_patch=8d3e80 size=1\r\nhost_only_patch=8d3ea0 size=1\r\nhost_only_patch=8d3f30 size=1\r\nbasic_features_only=1 advanced_commands_blocked=10\r\nlong_toolbar_button_disabled=0\r\ndll_sha256=bc1e6c3270107d78dec3bc5ce3b1465e7b3d3b7e7813987cca65ae277c4563e4\r\nstage=long-offset-algorithm-ready\r\nstage=long-local-launch\r\nlong_selection_rect=100,100,739,579\r\nstage=long-start-returned\r\ninitial_long_size=640,480\r\nlatest_grab_size=640,480 first=ff000000 scroll=0\r\ngrab_target=100,100,739,579 stopped=0 cv_stopped=0\r\nscrolled_long_size=640,600\r\nlatest_grab_size=640,480 first=ff4e3296 scroll=120\r\ngrab_target=100,100,739,579 stopped=0 cv_stopped=0\r\nscrolled_long_size=640,720\r\nlatest_grab_size=640,480 first=ffa46e14 scroll=240\r\ngrab_target=100,100,739,579 stopped=0 cv_stopped=0\r\nscrolled_long_size=640,840\r\nlatest_grab_size=640,480 first=ff825d0b scroll=360\r\ngrab_target=100,100,739,579 stopped=0 cv_stopped=0\r\nautomatic_scroll_result_width=640 height=840 mismatched_interior_pixels=0\r\nlong_png_saved=1\r\nlong_clipboard_copy=1 width=640 height=840\r\nstage=long-finished\r\nvisible_own_window=0000000000170D5A class=WxLongCaptureFixture rect=100,100,740,580\r\nlong_active_after_finish=0 long_copied=1\r\n",
+  "stderr": "",
+  "weixin_pids_after": [],
+  "clipboard_after_exit": {
+    "sequence": 475,
+    "bitmap_available": true,
+    "header_size": 124,
+    "width": 640,
+    "height": 840,
+    "allocated_bytes": 2150524,
+    "windows_bitmap_read_rows": 840
+  }
+}

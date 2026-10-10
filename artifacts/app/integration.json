@@ -1,0 +1,12 @@
+{
+  "tray_pid": 12604,
+  "tray_instances": 1,
+  "second_instance_exit": 0,
+  "host_pid": 11940,
+  "screenshot_started": true,
+  "stop_command_exit": 0,
+  "tray_exit_success": true,
+  "hosts_after_stop": 0,
+  "keyboard_input_generated": false,
+  "visual_review": false
+}

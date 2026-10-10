@@ -1,0 +1,15 @@
+{
+  "first_host_pid": 26140,
+  "idle_host_bytes": 23302144,
+  "capture_request_exit": 0,
+  "capture_started": true,
+  "capture_timing": [
+    "2026-10-10T09:51:26.2598829+08:00 capture_started request_ms=144"
+  ],
+  "first_host_replaced": true,
+  "second_host_ready": true,
+  "idle_stop_success": true,
+  "hosts_after_stop": 0,
+  "keyboard_input_generated": false,
+  "visual_review": false
+}

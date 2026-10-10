@@ -1,0 +1,383 @@
+[
+  {
+    "class": "weshot::ScreenShoter",
+    "strings": [
+      "weshot::ScreenShoter",
+      "pinData",
+      "",
+      "std::shared_ptr<QMimeData>",
+      "Captured",
+      "etype",
+      "closed",
+      "start",
+      "exit",
+      "share",
+      "pin",
+      "ask_ai",
+      "save",
+      "copy",
+      "qrcode",
+      "handle_qr_code_result",
+      "convert",
+      "long_screenshot",
+      "translate_enter",
+      "translate_leave",
+      "aimosaic_enter",
+      "aimosaic_leave",
+      "snip",
+      "std::pair<QPixmap,QPoint>",
+      "moveMenu",
+      "updateCursor",
+      "ShotplaceLocation",
+      "refresh",
+      "createItem",
+      "pos",
+      "finishItem"
+    ],
+    "stringdata_rva": "0xae41c10",
+    "static_metaobject_rva": "0x8c14670",
+    "static_metacall_rva": "0x8a8740",
+    "parent_metaobject_rva": "0x8d93e50",
+    "methods": [
+      {
+        "index": 0,
+        "name": "pinData",
+        "flags": 6,
+        "parameters": [
+          43,
+          2147483651,
+          2
+        ]
+      },
+      {
+        "index": 1,
+        "name": "Captured",
+        "flags": 6,
+        "parameters": [
+          43,
+          2,
+          5
+        ]
+      },
+      {
+        "index": 2,
+        "name": "closed",
+        "flags": 6,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 3,
+        "name": "start",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 4,
+        "name": "exit",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 5,
+        "name": "share",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 6,
+        "name": "pin",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 7,
+        "name": "ask_ai",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 8,
+        "name": "save",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 9,
+        "name": "copy",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 10,
+        "name": "qrcode",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 11,
+        "name": "handle_qr_code_result",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 12,
+        "name": "convert",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 13,
+        "name": "long_screenshot",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 14,
+        "name": "translate_enter",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 15,
+        "name": "translate_leave",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 16,
+        "name": "aimosaic_enter",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 17,
+        "name": "aimosaic_leave",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 18,
+        "name": "snip",
+        "flags": 10,
+        "parameters": [
+          2147483671
+        ]
+      },
+      {
+        "index": 19,
+        "name": "moveMenu",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 20,
+        "name": "updateCursor",
+        "flags": 10,
+        "parameters": [
+          43,
+          2147483674,
+          2
+        ]
+      },
+      {
+        "index": 21,
+        "name": "refresh",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 22,
+        "name": "createItem",
+        "flags": 10,
+        "parameters": [
+          43,
+          26,
+          29
+        ]
+      },
+      {
+        "index": 23,
+        "name": "finishItem",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      }
+    ]
+  },
+  {
+    "class": "mmui::ScreenshotView",
+    "strings": [
+      "mmui::ScreenshotView",
+      "ScreenshotWillStart",
+      "",
+      "ScreenshotDidFinish",
+      "etype",
+      "signalUpdate",
+      "Captured"
+    ],
+    "stringdata_rva": "0xae40df0",
+    "static_metaobject_rva": "0x8c13a40",
+    "static_metacall_rva": "0x8a6210",
+    "parent_metaobject_rva": "0x8b768d8",
+    "methods": [
+      {
+        "index": 0,
+        "name": "ScreenshotWillStart",
+        "flags": 6,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 1,
+        "name": "ScreenshotDidFinish",
+        "flags": 6,
+        "parameters": [
+          43,
+          2,
+          4
+        ]
+      },
+      {
+        "index": 2,
+        "name": "signalUpdate",
+        "flags": 6,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 3,
+        "name": "Captured",
+        "flags": 10,
+        "parameters": [
+          43,
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "class": "mmui::ScreenShotClientService",
+    "strings": [
+      "mmui::ScreenShotClientService"
+    ],
+    "stringdata_rva": "0xae48988",
+    "static_metaobject_rva": "0x8c19078",
+    "static_metacall_rva": "0xafb0",
+    "parent_metaobject_rva": "0x8c18a08",
+    "methods": []
+  },
+  {
+    "class": "weshot::WeShot",
+    "strings": [
+      "weshot::WeShot",
+      "signalPixmap",
+      "",
+      "path",
+      "exec",
+      "trigger",
+      "QWidget*",
+      "window",
+      "from",
+      "session_id",
+      "clear"
+    ],
+    "stringdata_rva": "0xae42050",
+    "static_metaobject_rva": "0x8c14788",
+    "static_metacall_rva": "0x8a8b60",
+    "parent_metaobject_rva": "0x8b768d8",
+    "methods": [
+      {
+        "index": 0,
+        "name": "signalPixmap",
+        "flags": 6,
+        "parameters": [
+          43,
+          10,
+          3
+        ]
+      },
+      {
+        "index": 1,
+        "name": "exec",
+        "flags": 6,
+        "parameters": [
+          43
+        ]
+      },
+      {
+        "index": 2,
+        "name": "trigger",
+        "flags": 10,
+        "parameters": [
+          43,
+          2147483654,
+          2,
+          10,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "index": 3,
+        "name": "trigger",
+        "flags": 42,
+        "parameters": [
+          43,
+          2147483654,
+          2,
+          7,
+          8
+        ]
+      },
+      {
+        "index": 4,
+        "name": "clear",
+        "flags": 10,
+        "parameters": [
+          43
+        ]
+      }
+    ]
+  }
+]

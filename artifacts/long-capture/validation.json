@@ -1,0 +1,56 @@
+{
+  "version": "4.1.15.53",
+  "ocr_plugin_version": 8096,
+  "checks": {
+    "copy": {
+      "exit_code": 0,
+      "client_absent": true,
+      "clipboard_after_exit": {
+        "sequence": 479,
+        "bitmap_available": true,
+        "header_size": 124,
+        "width": 640,
+        "height": 840,
+        "allocated_bytes": 2150524,
+        "windows_bitmap_read_rows": 840
+      }
+    },
+    "up": {
+      "exit_code": 0,
+      "client_absent": true,
+      "clipboard_after_exit": {
+        "sequence": 483,
+        "bitmap_available": true,
+        "header_size": 124,
+        "width": 640,
+        "height": 840,
+        "allocated_bytes": 2150524,
+        "windows_bitmap_read_rows": 840
+      }
+    },
+    "cancel": {
+      "exit_code": 0,
+      "client_absent": true,
+      "clipboard_after_exit": null
+    }
+  },
+  "png_pixel_checks": [
+    {
+      "direction": "copy",
+      "width": 640,
+      "height": 840,
+      "all_pixel_mismatches": 0
+    },
+    {
+      "direction": "up",
+      "width": 640,
+      "height": 840,
+      "all_pixel_mismatches": 0
+    }
+  ],
+  "ordinary_screenshot_regression_passed": true,
+  "ocr_first_call_regression_passed": true,
+  "physical_mouse_keyboard_test_performed": false,
+  "save_dialog_interaction_verified": false,
+  "multi_monitor_mixed_dpi_verified": false
+}

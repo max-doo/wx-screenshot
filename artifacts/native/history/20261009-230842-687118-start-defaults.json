@@ -1,0 +1,25 @@
+{
+  "exit_code": 0,
+  "stdout": "stage=load-library\r\nmodule_base=00007FFC66C70000\r\nstage=qapplication-constructor\r\nqapplication=000001FB0BDB0000\r\nhost_only_patch=baa880 size=12\r\nhost_only_patch=1d68ac5 size=5\r\nhost_only_patch=1d68e60 size=5\r\nhost_only_patch=1d5381a size=15\r\nhost_only_patch=1d56050 size=1\r\nhost_only_patch=1d60a53 size=12\r\nhost_only_patch=4281a11 size=7\r\nhost_only_patch=1d6bdcf size=5\r\nhost_only_patch=1d6c098 size=5\r\nhost_only_patch=1d6c2df size=5\r\nhost_only_patch=1d6c4fd size=5\r\nhost_only_patch=1d6c77f size=5\r\nstage=screenshot-style-initializer\r\nnative_toolbar_size=32,32\r\nstage=screenshoter-constructor\r\nscreenshoter=000001FB0EEB0000 vtable=00007FFC6FFE9A98\r\nstage=screenshoter-start\r\nstage=start-returned\r\npixmap_offset=e8 width=2560 height=1440\r\npixmap_offset=108 width=0 height=0\r\ncaptured_image_width=2560 height=1440 depth=32 sampled_pixels=256 samples_different_from_first=225\r\nvisible_own_window=00000000005D090E class=Qt51514QWindowIcon rect=0,0,2560,1440\r\nvisible_own_window_count=1\r\nstage=screenshoter-exit\r\npixmap_offset=e8 width=0 height=0\r\npixmap_offset=108 width=958 height=569\r\nvisible_own_window=00000000005D090E class=Qt51514QWindowIcon rect=0,0,2560,1440\r\nvisible_own_window_count=1\r\nstage=exit-returned\r\npixmap_offset=e8 width=0 height=0\r\npixmap_offset=108 width=958 height=569\r\nvisible_own_window=00000000005D090E class=Qt51514QWindowIcon rect=0,0,2560,1440\r\nvisible_own_window_count=1\r\nstage=persist-clipboard\r\nclipboard_flush_hresult=00000000\r\nstage=done\r\n",
+  "stderr": "QFont::setPointSizeF: Point size <= 0 (0.000000), must be greater than 0\r\n",
+  "timeout": false,
+  "mode": "start-defaults",
+  "hold_seconds": 60,
+  "observed_at": "2026-10-09T23:08:33.996185+08:00",
+  "supported_version": "4.1.15.53",
+  "weixin_pids_before": [],
+  "dll_path": "D:\\Program Files (x86)\\Tencent\\Weixin\\4.1.15.53\\Weixin.dll",
+  "dll_sha256": "88eabf78f961e0abe26b397521b05f4ba6cd752727fb9db74a2b3f660b0400f2",
+  "clipboard_after_host_exit": {
+    "sequence": 2384,
+    "bitmap_available": true,
+    "header_size": 124,
+    "width": 958,
+    "height": 569,
+    "allocated_bytes": 1636568,
+    "windows_bitmap_read_rows": 569
+  },
+  "weixin_pids_after": [],
+  "client_absent_at_both_snapshots": true,
+  "note": "Own host only; no WeChatMain call, injection or on-disk patch. Defaults modes adapt service dependencies in this child and initialize native screenshot styles. Select/copy/edit probes set own object state and call native methods without mouse/key automation. Clipboard evidence, when present, is read after host exit; physical UI interaction remains unverified."
+}

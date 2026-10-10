@@ -1,0 +1,24 @@
+{
+  "exit_code": 0,
+  "stdout": "stage=load-library\r\nmodule_base=00007FFC709E0000 qapp_before=0000000000000000\r\nstage=qapplication-constructor\r\nqapp_after=0000026005260000\r\nhost_only_patch=bc38d0 size=12\r\nhost_only_patch=1d0b88a size=8\r\nhost_only_patch=1d0783a size=5\r\nhost_only_patch=1d14347 size=12\r\nhost_only_patch=41690d1 size=7\r\nhost_only_patch=1d1ed68 size=5\r\nstage=screenshoter-constructor\r\nscreenshoter=00000260054D0000 vtable=00007FFC79910028\r\nstage=screenshoter-start\r\nstage=start-returned\r\npixmap_offset=e0 width=2560 height=1440\r\npixmap_offset=100 width=0 height=0\r\ncaptured_image_width=2560 height=1440 depth=32 sampled_pixels=256 samples_different_from_first=225\r\nvisible_own_window=00000000001B0ACE class=Qt51514QWindowIcon rect=0,0,2560,1440\r\nvisible_own_window_count=1\r\nstage=screenshoter-exit\r\npixmap_offset=e0 width=2560 height=1440\r\npixmap_offset=100 width=0 height=0\r\ncaptured_image_width=2560 height=1440 depth=32 sampled_pixels=256 samples_different_from_first=225\r\nvisible_own_window=00000000001B0ACE class=Qt51514QWindowIcon rect=0,0,2560,1440\r\nvisible_own_window_count=1\r\nstage=exit-returned\r\npixmap_offset=e0 width=0 height=0\r\npixmap_offset=100 width=0 height=0\r\nvisible_own_window=00000000001B0ACE class=Qt51514QWindowIcon rect=0,0,2560,1440\r\nvisible_own_window_count=1\r\nstage=done\r\n",
+  "stderr": "",
+  "timeout": false,
+  "mode": "start-defaults",
+  "observed_at": "2026-10-09T22:14:10.457570+08:00",
+  "dll_sha256": "8f7406a8a465e851ee10eaecccb572d0e5b4e00d480c770938c714c396097b74",
+  "weixin_pids_before": [
+    27164,
+    28240,
+    28652,
+    29332,
+    29504
+  ],
+  "weixin_pids_after": [
+    27164,
+    28240,
+    28652,
+    29332,
+    29504
+  ],
+  "note": "Own host only, no WeChatMain call. Existing Weixin remains running; this is not a client-exited acceptance test."
+}

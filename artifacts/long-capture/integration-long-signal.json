@@ -1,0 +1,1 @@
+[{"rva": "0x8d3c56", "target": "0x8d4100", "function": "0x8d34d0", "kind": "rip"}, {"rva": "0x1d5c86b", "target": "0x8d4100", "function": "0x1d5c86b", "kind": "branch"}, {"rva": "0x1d5f93d", "target": "0x8d4100", "function": "0x1d5ee60", "kind": "rip"}]
