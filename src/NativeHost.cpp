@@ -270,6 +270,15 @@ static int run(const wchar_t* dll,const char* mode,int holdSeconds,const char* f
     if (basic && strcmp(mode,"verify-basic") && clientRunning()) { stage("handoff-to-weixin");return 20; }
     if (!verifiedDll(dll)) { stage("unsupported-dll");return 10; }
     if (!strcmp(mode,"verify-basic")) { stage("verified");return 0; }
+    // Core and bridge may live in different installed version directories.
+    wchar_t bridgeDirectory[32768]={},bridgePath[32768]={};
+    DWORD bridgeLength=GetEnvironmentVariableW(L"WX_SCREENSHOT_BRIDGE_DIR",bridgeDirectory,32768);
+    if (bridgeLength && bridgeLength<32768 &&
+        swprintf_s(bridgePath,L"%s\\mmmojo_64.dll",bridgeDirectory)>0 &&
+        verifiedDll(bridgePath,"5e8b77a0c7c151b7f8c4e847de9f873de5da4f0e14ed03718bf68daa9b01d106")) {
+        auto addDirectory=(void* (WINAPI*)(const wchar_t*))GetProcAddress(GetModuleHandleW(L"kernel32.dll"),"AddDllDirectory");
+        if (addDirectory) printf("bridge_directory_added=%d\n",addDirectory(bridgeDirectory)!=NULL);
+    }
     stage("load-library");
     image=(unsigned char*)LoadLibraryExW(dll,NULL,LOAD_LIBRARY_SEARCH_DLL_LOAD_DIR|LOAD_LIBRARY_SEARCH_DEFAULT_DIRS);
     if (!image) { printf("load_error=%lu\n",GetLastError());return 2; }

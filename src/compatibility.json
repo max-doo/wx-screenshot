@@ -1,0 +1,101 @@
+{
+  "id": "wechat-4.1.15.53-ocr-8096",
+  "files": [
+    {
+      "path": "core\\mmmojo_64.dll",
+      "sha256": "5e8b77a0c7c151b7f8c4e847de9f873de5da4f0e14ed03718bf68daa9b01d106",
+      "bytes": 2499176,
+      "capability": "ocr"
+    },
+    {
+      "path": "core\\Weixin.dll",
+      "sha256": "88eabf78f961e0abe26b397521b05f4ba6cd752727fb9db74a2b3f660b0400f2",
+      "bytes": 204279336,
+      "capability": "capture"
+    },
+    {
+      "path": "ocr\\charset_zh13562.txt",
+      "sha256": "e61c2b740d4f09263cdd3495825c1b17d69bd073e4bf99272ac2c075e4c5bbc8",
+      "bytes": 54258,
+      "capability": "ocr"
+    },
+    {
+      "path": "ocr\\DeepSR_REPSR_R_M4C16_Flip_ep24.xnet",
+      "sha256": "529969c2d81b62cf1d8fcac2a1d67fcf08771c810e05bfb3006990746073f65d",
+      "bytes": 45388,
+      "capability": "ocr"
+    },
+    {
+      "path": "ocr\\file_component.xml",
+      "sha256": "af7462fa0318bf496f1728b982810cf015353f621d72fa2c7d73df11349744af",
+      "bytes": 1573,
+      "capability": "ocr"
+    },
+    {
+      "path": "ocr\\FPMMFG1V1.2.0.26.xnet",
+      "sha256": "a9e9a990ca68872baba7a37a9bf1cadabb9c54b84c9cb43ce19634619f744678",
+      "bytes": 1604697,
+      "capability": "ocr"
+    },
+    {
+      "path": "ocr\\FPMMFG2V1.3.1.26.xnet",
+      "sha256": "6e998da766ef2a62b9f114ead019cdff3df673f6c951c531a58c8e568d1f0c21",
+      "bytes": 6952285,
+      "capability": "ocr"
+    },
+    {
+      "path": "ocr\\paragraph_det_fp16_v2.xnet",
+      "sha256": "055fb665b8d728d869ff555969441175f78929cace3647a4ba01cb71a4be8555",
+      "bytes": 2937632,
+      "capability": "ocr"
+    },
+    {
+      "path": "ocr\\PrivacyDetectV8.0.26.xnet",
+      "sha256": "104793c78465c93bcfe4165cbfa25210015d2870b14614be58fd338694224b8e",
+      "bytes": 5351702,
+      "capability": "ocr"
+    },
+    {
+      "path": "ocr\\QBarDetV1.7.0.26.xnet",
+      "sha256": "4bebaeb0fa34a020522768fa649a45e28e3b768d7c9ca0458a4fe4be7d4b2296",
+      "bytes": 413819,
+      "capability": "ocr"
+    },
+    {
+      "path": "ocr\\QBarSegV1.1.0.26.xnet",
+      "sha256": "30a536fa8b35d60bf39ec780259f37b64da8393de54a50fa7d6c71cea58b053d",
+      "bytes": 224449,
+      "capability": "ocr"
+    },
+    {
+      "path": "ocr\\sohu_simp.txt",
+      "sha256": "6e0d87da6d1bec55d772244aa85caece31753e010670c712eab5ca533a269504",
+      "bytes": 19919,
+      "capability": "ocr"
+    },
+    {
+      "path": "ocr\\text_det_fp16_v2.xnet",
+      "sha256": "3d24e46ad2b7103370656043965548acfb59a7d33c4ea7689abd5f4cdfdf0279",
+      "bytes": 1447764,
+      "capability": "ocr"
+    },
+    {
+      "path": "ocr\\text_rec_zh13562_fp16_v2.xnet",
+      "sha256": "fc5c638d5e4d1eb7399e3be89a52f37a527631a41c9869364a350f6ae4cf20b8",
+      "bytes": 8354384,
+      "capability": "ocr"
+    },
+    {
+      "path": "ocr\\wxocr.dll",
+      "sha256": "bc1e6c3270107d78dec3bc5ce3b1465e7b3d3b7e7813987cca65ae277c4563e4",
+      "bytes": 24486952,
+      "capability": "ocr"
+    },
+    {
+      "path": "ocr\\x64.config",
+      "sha256": "5609f728403e197bb255ef50c62aeabb1f93b09f7b7c379903440b65cd4319cb",
+      "bytes": 3,
+      "capability": "ocr"
+    }
+  ]
+}

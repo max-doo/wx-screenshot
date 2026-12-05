@@ -38,24 +38,27 @@ internal sealed class OcrJob : IDisposable
     bool canceled;
 
     internal static string FindPlugin() {
-        string plugin = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
-            @"Tencent\xwechat\XPlugin\Plugins\WeChatOcr\8096\extracted\wxocr.dll");
-        if (!File.Exists(plugin)) throw new IOException("本机缺少已适配的微信 OCR 组件（8096）。请先在微信中使用一次文字识别，安装组件后再试。");
+        return FindComponents().Plugin;
+    }
+    internal static CompatibleRuntime.OcrSelection FindComponents() {
+        var components = CompatibleRuntime.Ocr();
+        string plugin = components.Plugin;
         string hash;
         using (var sha = SHA256.Create()) using (var file = File.OpenRead(plugin))
             hash = BitConverter.ToString(sha.ComputeHash(file)).Replace("-", "").ToLowerInvariant();
         if (hash != "bc1e6c3270107d78dec3bc5ce3b1465e7b3d3b7e7813987cca65ae277c4563e4")
             throw new IOException("本机 OCR 组件已更新，当前助手尚未适配这个版本。");
-        return plugin;
+        return components;
     }
     internal string Recognize(string image) {
-        string plugin = FindPlugin();
-        string folder = AppDomain.CurrentDomain.BaseDirectory;
+        var components = FindComponents();
+        string plugin = components.Plugin;
+        string folder = RuntimeFiles.Folder;
         string exe = Path.Combine(folder, "WxOcr.exe"), worker = Path.Combine(folder, "WxOcrWorker.exe");
         if (!File.Exists(exe) || !File.Exists(worker)) throw new IOException("OCR 程序文件缺失，请保留发布目录中的四个 EXE。");
         string work = Path.Combine(ScreenshotApp.DataRoot, "ocr", Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(work);
-        var info = new ProcessStartInfo(exe, Quote(plugin) + " " + Quote(Path.GetDirectoryName(ScreenshotApp.FindDll())) + " " + Quote(Path.GetFullPath(image))) {
+        var info = new ProcessStartInfo(exe, Quote(plugin) + " " + Quote(components.BridgeFolder) + " " + Quote(Path.GetFullPath(image))) {
             WorkingDirectory = work, UseShellExecute = false, CreateNoWindow = true,
             RedirectStandardOutput = true, RedirectStandardError = true,
             StandardOutputEncoding = Encoding.UTF8, StandardErrorEncoding = Encoding.UTF8

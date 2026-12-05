@@ -7,6 +7,7 @@ using System.Runtime.InteropServices;
 using System.Security.Cryptography;
 using System.Text;
 using System.Threading;
+using System.Threading.Tasks;
 using System.Web.Script.Serialization;
 using System.Windows.Forms;
 using Microsoft.Win32;
@@ -30,6 +31,10 @@ internal sealed class HotkeyState
 {
     readonly bool[] down = new bool[256];
     internal void Seed(int key, bool pressed) { down[key] = pressed; }
+    internal void ReleaseMissing(Func<int, bool> isPressed) {
+        for (int key = 0; key < down.Length; ++key)
+            if (down[key] && !isPressed(key)) down[key] = false;
+    }
     internal bool Update(int key, bool pressed, Hotkey shortcut) {
         if (key < 0 || key >= down.Length) return false;
         bool repeat = down[key]; down[key] = pressed;
@@ -43,24 +48,53 @@ internal sealed class HotkeyState
 
 internal sealed class KeyboardListener : IDisposable
 {
-    delegate IntPtr HookProc(int code, IntPtr message, IntPtr data);
-    [DllImport("user32.dll", SetLastError = true)] static extern IntPtr SetWindowsHookEx(int id, HookProc proc, IntPtr module, uint thread);
-    [DllImport("user32.dll")] static extern bool UnhookWindowsHookEx(IntPtr hook);
-    [DllImport("user32.dll")] static extern IntPtr CallNextHookEx(IntPtr hook, int code, IntPtr message, IntPtr data);
+    [StructLayout(LayoutKind.Sequential)]
+    internal struct RawKeyboardPacket {
+        internal uint Type, Size;
+        internal IntPtr Device, WParam;
+        internal ushort MakeCode, Flags, Reserved, VKey;
+        internal uint Message, ExtraInformation;
+    }
+    [StructLayout(LayoutKind.Sequential)]
+    struct RawDevice {
+        internal ushort UsagePage, Usage;
+        internal uint Flags;
+        internal IntPtr Target;
+    }
+    [DllImport("user32.dll", SetLastError = true)]
+    static extern bool RegisterRawInputDevices(RawDevice[] devices, uint count, uint size);
+    [DllImport("user32.dll", SetLastError = true)]
+    static extern uint GetRawInputData(IntPtr input, uint command, out RawKeyboardPacket data, ref uint size, uint headerSize);
     [DllImport("user32.dll")] internal static extern short GetAsyncKeyState(int key);
     [DllImport("user32.dll")] static extern bool PostThreadMessage(uint thread, uint message, IntPtr w, IntPtr l);
-    [DllImport("kernel32.dll", CharSet = CharSet.Unicode)] static extern IntPtr GetModuleHandle(string name);
     [DllImport("kernel32.dll")] static extern uint GetCurrentThreadId();
     readonly Thread thread;
     readonly ManualResetEvent ready = new ManualResetEvent(false);
     readonly HotkeyState state = new HotkeyState();
     readonly Action triggered;
-    HookProc callback;
-    IntPtr hook;
+    volatile bool installed;
     uint threadId;
     Exception startupError;
     internal volatile Hotkey Shortcut;
-    internal bool Installed { get { return hook != IntPtr.Zero; } }
+    internal bool Installed { get { return installed; } }
+
+    sealed class InputWindow : NativeWindow, IDisposable {
+        readonly KeyboardListener owner;
+        internal InputWindow(KeyboardListener listener) {
+            owner = listener;
+            CreateHandle(new CreateParams { Caption = "WxScreenshot.Keyboard", Parent = new IntPtr(-3) });
+        }
+        protected override void WndProc(ref Message message) {
+            if (message.Msg == 0xff) {
+                uint size = (uint)Marshal.SizeOf(typeof(RawKeyboardPacket));
+                RawKeyboardPacket packet;
+                uint read = GetRawInputData(message.LParam, 0x10000003, out packet, ref size, (uint)(8 + 2 * IntPtr.Size));
+                if (read == (uint)Marshal.SizeOf(typeof(RawKeyboardPacket))) owner.OnPacket(packet);
+            }
+            base.WndProc(ref message);
+        }
+        public void Dispose() { DestroyHandle(); }
+    }
 
     internal KeyboardListener(Hotkey shortcut, Action action) {
         Shortcut = shortcut; triggered = action;
@@ -74,28 +108,44 @@ internal sealed class KeyboardListener : IDisposable
             threadId = GetCurrentThreadId();
             foreach (int key in new[] { 0xa0, 0xa1, 0xa2, 0xa3, 0xa4, 0xa5, 0x5b, 0x5c })
                 state.Seed(key, (GetAsyncKeyState(key) & 0x8000) != 0);
-            callback = OnKey;
-            hook = SetWindowsHookEx(13, callback, GetModuleHandle(null), 0);
-            if (hook == IntPtr.Zero) throw new Win32Exception(Marshal.GetLastWin32Error(), "无法监听截图快捷键");
-            // Create the message queue before publishing readiness to Dispose().
-            using (var queue = new Control()) {
-                IntPtr handle = queue.Handle;
+            // INPUTSINK receives keyboard notifications in the background without
+            // reserving a hotkey, suppressing input, or relying on a timed hook.
+            using (var input = new InputWindow(this))
+            using (var reconcile = new System.Windows.Forms.Timer { Interval = 250 }) {
+                if (!RegisterRawInputDevices(new[] { new RawDevice { UsagePage = 1, Usage = 6, Flags = 0x100, Target = input.Handle } },
+                    1, (uint)Marshal.SizeOf(typeof(RawDevice))))
+                    throw new Win32Exception(Marshal.GetLastWin32Error(), "无法监听截图快捷键");
+                installed = true;
+                reconcile.Tick += delegate { state.ReleaseMissing(key => (GetAsyncKeyState(key) & 0x8000) != 0); };
+                reconcile.Start();
+                ScreenshotApp.Log("keyboard_listener=raw_input installed=true");
                 ready.Set(); Application.Run();
+                reconcile.Stop();
             }
-        } catch (Exception error) { startupError = error; ready.Set(); }
-        finally { if (hook != IntPtr.Zero) { UnhookWindowsHookEx(hook); hook = IntPtr.Zero; } }
-    }
-    IntPtr OnKey(int code, IntPtr message, IntPtr data) {
-        if (code == 0 && (Marshal.ReadInt32(data, 8) & 0x10) == 0) {
-            int kind = message.ToInt32();
-            if (kind == 0x100 || kind == 0x104 || kind == 0x101 || kind == 0x105) {
-                if (state.Update(Marshal.ReadInt32(data), kind == 0x100 || kind == 0x104, Shortcut))
-                    try { triggered(); } catch (InvalidOperationException) { }
-            }
+        } catch (Exception error) {
+            startupError = error; ScreenshotApp.Log("keyboard_listener_error=" + error.Message); ready.Set();
         }
-        // Always forward, including the screenshot combination. Never reserve
-        // RegisterHotKey and never swallow Weixin's first key during startup.
-        return CallNextHookEx(hook, code, message, data);
+        finally {
+            if (installed) RegisterRawInputDevices(new[] { new RawDevice { UsagePage = 1, Usage = 6, Flags = 1 } },
+                1, (uint)Marshal.SizeOf(typeof(RawDevice)));
+            installed = false;
+        }
+    }
+    internal static bool UpdatePacket(HotkeyState state, RawKeyboardPacket packet, Hotkey shortcut) {
+        if (packet.Type != 1 || packet.VKey >= 255 || packet.MakeCode == 0xff) return false;
+        int key = packet.VKey;
+        // Raw input uses generic modifier codes; distinguish left and right so
+        // releasing one side does not erase a modifier still held on the other.
+        if (key == 0x10) key = packet.MakeCode == 0x36 ? 0xa1 : 0xa0;
+        else if (key == 0x11) key = (packet.Flags & 2) != 0 ? 0xa3 : 0xa2;
+        else if (key == 0x12) key = (packet.Flags & 2) != 0 ? 0xa5 : 0xa4;
+        return state.Update(key, (packet.Flags & 1) == 0, shortcut);
+    }
+    void OnPacket(RawKeyboardPacket packet) {
+        if (UpdatePacket(state, packet, Shortcut)) {
+            ScreenshotApp.Log("shortcut_triggered=" + Shortcut);
+            try { triggered(); } catch (InvalidOperationException) { }
+        }
     }
     public void Dispose() {
         if (thread.IsAlive) { PostThreadMessage(threadId, 0x12, IntPtr.Zero, IntPtr.Zero); thread.Join(2000); }
@@ -165,7 +215,7 @@ internal sealed class ScreenshotApp : ApplicationContext
     Process host;
     EventWaitHandle stopHost, startHost;
     volatile bool hostReady;
-    bool pending, closing, choosingShortcut, captureActive, warmFailed;
+    bool pending, closing, choosingShortcut, captureActive, warmFailed, preparing;
     Stopwatch captureWatch;
     Stopwatch retakeWait;
     const int RetakeWaitMs = 350;
@@ -205,27 +255,7 @@ internal sealed class ScreenshotApp : ApplicationContext
         }
     }
     internal static string FindDll() {
-        var roots = new System.Collections.Generic.List<string>();
-        foreach (RegistryKey hive in new[] { Registry.CurrentUser, Registry.LocalMachine })
-            foreach (string name in new[] { @"Software\Tencent\Weixin", @"Software\WOW6432Node\Tencent\Weixin" })
-                using (RegistryKey key = hive.OpenSubKey(name)) {
-                    string path = key == null ? null : key.GetValue("InstallPath") as string;
-                    if (!String.IsNullOrWhiteSpace(path)) roots.Add(path.Trim('"'));
-                }
-        roots.Add(@"D:\Program Files (x86)\Tencent\Weixin");
-        roots.Add(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles), @"Tencent\Weixin"));
-        roots.Add(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86), @"Tencent\Weixin"));
-        foreach (string root in roots) {
-            if (!Directory.Exists(root)) continue;
-            Version latest = null; string selected = null;
-            foreach (string dir in Directory.GetDirectories(root)) {
-                Version version;
-                if (Version.TryParse(Path.GetFileName(dir), out version) && File.Exists(Path.Combine(dir, "Weixin.dll")) &&
-                    (latest == null || version > latest)) { latest = version; selected = Path.Combine(dir, "Weixin.dll"); }
-            }
-            if (selected != null) return selected;
-        }
-        throw new FileNotFoundException("找不到微信 4.x 的安装组件，请确认微信仍安装在本机。");
+        return CompatibleRuntime.CaptureDll();
     }
     internal ScreenshotApp(string smoke, bool initialCapture) {
         smokeOutput = smoke; shortcut = ReadShortcut(); window = new TrayWindow();
@@ -323,13 +353,16 @@ internal sealed class ScreenshotApp : ApplicationContext
             hostReady = false; captureActive = false;
             Log("host_exit=" + result);
             if (result != 0 && result != 20 && result != 21) { warmFailed = true; pending = false; }
-            if (result == 10) Balloon("微信版本暂不兼容", "当前仅适配微信 4.1.15.53。已停止调用，请更新截图助手。");
+            if (result == 10) {
+                CompatibleRuntime.Invalidate();
+                Balloon("截图组件校验失败", "请重新截图，助手会重新检查本机组件；若仍失败，请更新截图助手以适配当前版本。");
+            }
             else if (result != 0 && result != 20 && result != 21) Balloon("截图未完成", "请重试。诊断日志保存在 " + Path.Combine(DataRoot, "app.log"));
         }
         OpenPendingOcr();
         if (pending) {
             // Start after shortcut modifiers are released, avoiding an Alt-held
-            // native editor. This runs on the UI timer, never in the input hook.
+            // native editor. This runs on the UI timer, never in the listener.
             bool held = false;
             foreach (int key in new[] { 0x10, 0x11, 0x12, shortcut.Key })
                 if ((KeyboardListener.GetAsyncKeyState(key) & 0x8000) != 0) held = true;
@@ -347,39 +380,53 @@ internal sealed class ScreenshotApp : ApplicationContext
             }
         }
         if (DateTime.UtcNow >= nextStatus) {
-            if (host == null && !warmFailed && smokeOutput == null && !ClientRunning()) Prepare();
+            if (host == null && !preparing && !warmFailed && smokeOutput == null && !ClientRunning()) Prepare();
             RefreshStatus(); nextStatus = DateTime.UtcNow.AddMilliseconds(500);
         }
         if (smokeOutput != null && (DateTime.UtcNow - started).TotalSeconds >= 3) {
-            WriteJson(smokeOutput, new { hook_installed = listener.Installed, tray_created = icon.Visible,
+            WriteJson(smokeOutput, new { keyboard_listener_installed = listener.Installed, keyboard_listener = "raw_input", tray_created = icon.Visible,
                 weixin_running = ClientRunning(), shortcut = shortcut.ToString(), handoff_count = HandoffCount,
                 launch_count = LaunchCount, menu_items = menu.Items.Count, startup_enabled = StartupEnabled(RunName),
                 visual_review = false, keyboard_input_generated = false }); ExitThread();
         }
     }
-    void Prepare() {
+    async void Prepare() {
+        if (preparing || closing) return;
         if (ClientRunning()) { ++HandoffCount; Log("capture_handoff before_launch"); return; }
+        preparing = true;
         try {
-            string dll = FindDll();
+            var components = await Task.Run(() => {
+                string selected = FindDll();
+                CompatibleRuntime.OcrSelection ocr = null;
+                // Optional capabilities cannot prevent ordinary screenshots.
+                try { ocr = OcrJob.FindComponents(); }
+                catch (Exception error) { Log("optional_ocr_unavailable=" + error.Message); }
+                return Tuple.Create(selected, ocr);
+            });
+            string dll = components.Item1;
+            if (closing) return;
+            if (ClientRunning()) { pending = false; ++HandoffCount; Log("capture_handoff after_prepare"); return; }
+            Log("component_selected capture=" + dll + " ocr=" + (components.Item2 == null ? "unavailable" : components.Item2.Plugin));
             string eventName = "Local\\WxScreenshot.Stop." + Guid.NewGuid().ToString("N");
             stopHost = new EventWaitHandle(false, EventResetMode.ManualReset, eventName);
             string startName = "Local\\WxScreenshot.Start." + Guid.NewGuid().ToString("N");
             startHost = new EventWaitHandle(false, EventResetMode.AutoReset, startName);
-            var info = CreateHostStartInfo("\"" + dll + "\" standby-basic 0 \"" + eventName + "\" \"" + startName + "\"");
+            var info = CreateHostStartInfo("\"" + dll + "\" standby-basic 0 \"" + eventName + "\" \"" + startName + "\"", components.Item2);
             host = new Process { StartInfo = info };
             host.OutputDataReceived += delegate(object sender, DataReceivedEventArgs args) { HandleHostOutput(args.Data, (Process)sender); };
             host.ErrorDataReceived += delegate(object sender, DataReceivedEventArgs args) { if (!String.IsNullOrEmpty(args.Data)) Log("host_stderr " + args.Data); };
             host.Start(); host.BeginOutputReadLine(); host.BeginErrorReadLine(); ++LaunchCount; Log("host_started pid=" + host.Id);
         } catch (Exception error) {
+            if (closing) return;
             if (host != null) { host.Dispose(); host = null; }
             if (stopHost != null) { stopHost.Dispose(); stopHost = null; }
             if (startHost != null) { startHost.Dispose(); startHost = null; }
             hostReady = false; warmFailed = true; pending = false;
             Log("launch_error=" + error.Message); Balloon("无法启动截图", error.Message);
-        }
+        } finally { preparing = false; }
     }
-    internal static ProcessStartInfo CreateHostStartInfo(string arguments) {
-        string exe = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "WxScreenshotHost.exe");
+    internal static ProcessStartInfo CreateHostStartInfo(string arguments, CompatibleRuntime.OcrSelection ocr = null) {
+        string exe = Path.Combine(RuntimeFiles.Folder, "WxScreenshotHost.exe");
         if (!File.Exists(exe)) throw new FileNotFoundException("截图组件缺失，请保留完整发布文件夹。", exe);
         string work = Path.Combine(DataRoot, "work"); Directory.CreateDirectory(work);
         var info = new ProcessStartInfo(exe, arguments) {
@@ -387,9 +434,8 @@ internal sealed class ScreenshotApp : ApplicationContext
             RedirectStandardOutput = true, RedirectStandardError = true, StandardOutputEncoding = Encoding.UTF8, StandardErrorEncoding = Encoding.UTF8
         };
         using (var owner = Process.GetCurrentProcess()) info.EnvironmentVariables["WX_SCREENSHOT_OWNER_PID"] = owner.Id.ToString();
-        info.EnvironmentVariables["WX_SCREENSHOT_OCR_DLL"] = Path.Combine(
-            Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
-            @"Tencent\xwechat\XPlugin\Plugins\WeChatOcr\8096\extracted\wxocr.dll");
+        info.EnvironmentVariables["WX_SCREENSHOT_OCR_DLL"] = ocr == null ? "" : ocr.Plugin;
+        info.EnvironmentVariables["WX_SCREENSHOT_BRIDGE_DIR"] = ocr == null ? "" : ocr.BridgeFolder;
         foreach (string variable in new[] { "APPDATA", "LOCALAPPDATA", "TEMP", "TMP" }) {
             // GetTempPath prioritizes TMP. Both names must use the same directory
             // accepted by OpenOcr, rather than work\tmp versus work\temp.
@@ -482,9 +528,27 @@ internal static class Program
     [STAThread] static int Main(string[] args) {
         Application.EnableVisualStyles(); Application.SetCompatibleTextRenderingDefault(false);
         try {
-            if (args.Length > 0 && args[0] == "--self-test") { SelfTest(args[1]); return 0; }
+            if (args.Length == 2 && args[0] == "--compatibility-check") {
+                string capture = null, ocr = null, bridge = null, captureError = null, ocrError = null;
+                try { capture = CompatibleRuntime.CaptureDll(); } catch (Exception error) { captureError = error.Message; }
+                try { var selected = OcrJob.FindComponents(); ocr = selected.Plugin; bridge = selected.BridgeFolder; }
+                catch (Exception error) { ocrError = error.Message; }
+                ScreenshotApp.WriteJson(args[1], new { passed = capture != null, capture_dll = capture,
+                    ocr_dll = ocr, capture_error = captureError, ocr_error = ocrError,
+                    bridge_directory = bridge, component_files_copied = false, dll_executed = false });
+                return capture != null ? 0 : 1;
+            }
+            if (args.Length == 2 && args[0] == "--package-check") {
+                RuntimeFiles.Ensure();
+                var files = new System.Collections.Generic.Dictionary<string, string>();
+                foreach (string name in RuntimeFiles.Names)
+                    using (Stream file = File.OpenRead(Path.Combine(RuntimeFiles.Folder, name))) files[name] = RuntimeFiles.Hash(file);
+                ScreenshotApp.WriteJson(args[1], new { passed = true, executable = Application.ExecutablePath,
+                    runtime_directory = RuntimeFiles.Folder, files = files }); return 0;
+            }
+            if (args.Length > 0 && args[0] == "--self-test") { RuntimeFiles.Ensure(); SelfTest(args[1]); return 0; }
             if (args.Length == 3 && args[0] == "--ocr-test") {
-                try { OcrJob.Verify(args[1], args[2]); return 0; }
+                try { RuntimeFiles.Ensure(); OcrJob.Verify(args[1], args[2]); return 0; }
                 catch (Exception error) { ScreenshotApp.WriteJson(args[2], new { passed = false, error = error.Message }); return 1; }
             }
             if (args.Length > 0 && args[0] == "--stop") { Send(TrayWindow.StopMessage); return 0; }
@@ -492,6 +556,7 @@ internal static class Program
             using (var mutex = new Mutex(true, "Local\\WxScreenshot.Tray", out owner)) {
                 if (!owner) { Send(args.Length > 0 && args[0] == "--capture" ? TrayWindow.CaptureMessage : TrayWindow.NoticeMessage); return 0; }
                 try {
+                    RuntimeFiles.Ensure();
                     string smoke = args.Length > 1 && args[0] == "--smoke" ? args[1] : null;
                     using (var app = new ScreenshotApp(smoke, args.Length > 0 && args[0] == "--capture")) Application.Run(app);
                 } finally { mutex.ReleaseMutex(); }
@@ -521,7 +586,11 @@ internal static class Program
         state.Update(0x5b, true, altA); Require(!state.Update(65, true, new Hotkey(3, 65)), "extra Win");
         Require(!Hotkey.Valid(0, 65) && !Hotkey.Valid(4, 65) && Hotkey.Valid(6, 65), "modifier validation");
         string temporary = "WxScreenshot_Test_" + Guid.NewGuid().ToString("N");
-        try { ScreenshotApp.WriteStartup(temporary, true); Require(ScreenshotApp.StartupEnabled(temporary), "startup written"); }
+        try {
+            ScreenshotApp.WriteStartup(temporary, true); Require(ScreenshotApp.StartupEnabled(temporary), "startup written");
+            using (RegistryKey key = Registry.CurrentUser.OpenSubKey(ScreenshotApp.RunKey))
+                Require((string)key.GetValue(temporary) == "\"" + Application.ExecutablePath + "\" --tray", "startup entry executable");
+        }
         finally { ScreenshotApp.WriteStartup(temporary, false); }
         Require(!ScreenshotApp.StartupEnabled(temporary), "startup removed");
         string dll = ScreenshotApp.FindDll(); string hash;

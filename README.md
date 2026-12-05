@@ -1,10 +1,10 @@
 # 微信截图助手
 
-**日常使用入口：双击项目根目录 `StartScreenshot.cmd`，或直接运行 `dist/WxScreenshot/WxScreenshot.exe`。** 程序常驻托盘，默认监听 Alt+A；微信主体退出后调用原生截图，微信运行时交给微信处理。右键可以切换开机自启和修改快捷键，没有配置页。支持基础截图和本地 OCR：框选后点击工具栏“文字识别”，可在独立窗口编辑、复制结果。运行不需要 Python 或编译环境。详细操作见 [USAGE.md](USAGE.md)。
+**日常使用入口：双击项目根目录 `StartScreenshot.cmd`，或直接运行单文件版 `dist/WxScreenshot.exe`。** 只需复制这一个 EXE，免安装；首次运行自动释放三个辅助程序到 `%LOCALAPPDATA%\WxScreenshot\runtime`。微信截图和 OCR 组件直接使用本机安装目录中的兼容文件，不复制组件；会搜索所有已安装版本，避免新版未适配时遮蔽仍然可用的旧版。原四文件便携包保留在 `dist/WxScreenshot/`。程序常驻托盘，默认监听 Alt+A；微信主体退出后调用原生截图，微信运行时交给微信处理。右键可以切换开机自启和修改快捷键，没有配置页。支持基础截图和本地 OCR：框选后点击工具栏“文字识别”，可在独立窗口编辑、复制结果。运行不需要 Python 或编译环境。详细操作见 [USAGE.md](USAGE.md)，组件选择和维护边界见 [COMPATIBILITY.md](COMPATIBILITY.md)。
 
 左键单击托盘即可截图。组件现在提前在后台校验和加载，收到请求后才创建截图对象并捕获屏幕。本机测量的准备完成后请求到窗口证据约为 130–162 毫秒，待命宿主额外占用约 23 MB 内存；刚启动或上一张截图刚结束时仍可能需要等待准备完成。测量边界见验证报告。
 
-2026 年 10 月 10 日构建包含单实例、后台预热、独立截图和 OCR 进程、无 60 秒限制的交互模式、退出清理、微信运行状态检查和完整 DLL 哈希校验。除 OCR 外的未适配高级入口仍屏蔽调用，部分原生图标仍会显示。源码为 `src/WxScreenshot.cs`、`src/OcrResultWindow.cs` 和 `src/NativeHost.cpp`，使用 `scripts/build-app.cmd` 编译；发布文件夹内四个 EXE 需要放在一起。验证记录见 [APP_VALIDATION.md](APP_VALIDATION.md)，OCR 桥接参考来源见 [OCR_REFERENCE.md](OCR_REFERENCE.md)。
+当前构建包含单实例、后台预热、独立截图和 OCR 进程、无 60 秒限制的交互模式、退出清理、微信运行状态检查、已安装兼容组件的发现与选择，以及执行前的完整 DLL 哈希校验。未适配高级入口仍屏蔽调用，部分原生图标仍会显示。源码为 `src/WxScreenshot.cs`、`src/OcrResultWindow.cs`、`src/RuntimeFiles.cs`、`src/CompatibleRuntime.cs` 和 `src/NativeHost.cpp`，适配文件清单为 `src/compatibility.json`。使用 `scripts/build-app.cmd` 编译便携包及单文件版；已有辅助程序时可用 `scripts/build-single.cmd` 单独重新打包。验证记录见 [APP_VALIDATION.md](APP_VALIDATION.md)，OCR 桥接参考来源见 [OCR_REFERENCE.md](OCR_REFERENCE.md)。
 
 ## 原生组件研究记录
 

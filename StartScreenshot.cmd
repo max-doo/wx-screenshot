@@ -1,2 +1,2 @@
 @echo off
-start "" "%~dp0dist\WxScreenshot\WxScreenshot.exe" --tray
+start "" "%~dp0dist\WxScreenshot.exe" --tray

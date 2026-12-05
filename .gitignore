@@ -7,3 +7,6 @@ artifacts/app/cold/
 *.pdb
 *.ilk
 artifacts/native/work/
+artifacts/private-runtime/runtime/
+artifacts/private-runtime/bin/
+artifacts/private-runtime/work/
